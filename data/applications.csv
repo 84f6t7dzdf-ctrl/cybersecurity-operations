@@ -1,0 +1,81 @@
+app_id,application,business_function,criticality,business_owner,supporting_infrastructure
+APP-000,Manufacturing execution #1,Manufacturing execution,4,bo38@asterion.example,ohi-web-00031;BHM-NET-01104;OHI-LIN-02309
+APP-001,ERP #1,ERP,4,bo22@asterion.example,lyo-wor-02999;mty-win-01003;lyo-web-01633;ohi-web-01350;LYO-NET-01847;LYO-WEB-02685;BHM-LIN-02399;BHM-WIN-00841
+APP-002,Quality management #1,Quality management,3,bo26@asterion.example,STU-WEB-01538;MTY-NET-01382;MTY-NET-02687;suz-net-02186
+APP-003,Supply chain #1,Supply chain,3,bo17@asterion.example,STU-NET-02198;stu-web-01143;bhm-wor-00855;suz-web-02025;lyo-win-00391;BHM-WIN-00407
+APP-004,Engineering PLM #1,Engineering PLM,3,bo45@asterion.example,mty-wor-02736;bhm-lin-01246;AZ-NET-01074
+APP-005,Finance #1,Finance,2,bo33@asterion.example,suz-win-00068;MTY-WIN-01522;bhm-win-00017
+APP-006,HR #1,HR,2,bo45@asterion.example,lyo-win-00984;MTY-WEB-00555;ohi-web-00842;MTY-WIN-02228;suz-win-00425;BHM-LIN-02016;STU-WOR-02303
+APP-007,Email & collaboration #1,Email & collaboration,2,bo30@asterion.example,ohi-web-01421;MTY-WOR-00493;stu-lin-01310;STU-WIN-00309;stu-wor-01303
+APP-008,Customer portal #1,Customer portal,3,bo24@asterion.example,OHI-WIN-00541;bhm-win-01158;SUZ-WIN-01984;suz-wor-00196;OHI-WEB-01063;SUZ-WEB-02998;OHI-WIN-02122
+APP-009,Warehouse management #1,Warehouse management,3,bo43@asterion.example,SUZ-WIN-00390;BHM-NET-02290;suz-net-00562;AZ-WEB-00473;suz-net-02605;bhm-web-00057;STU-NET-01494;MTY-LIN-00784;suz-wor-02257;STU-WOR-02118
+APP-010,Manufacturing execution #2,Manufacturing execution,4,bo26@asterion.example,SUZ-WOR-02329;stu-wor-01174;bhm-lin-01966;STU-WEB-00317;suz-wor-02919;SUZ-WIN-02359;suz-win-01844;suz-net-02984;mty-web-01506
+APP-011,ERP #2,ERP,4,bo11@asterion.example,SUZ-WIN-02577;OHI-NET-02867;stu-wor-01701;AZ-NET-01400;BHM-WIN-00165;stu-net-00398;bhm-net-00174;suz-web-00275;mty-web-02901;OHI-WOR-00682
+APP-012,Quality management #2,Quality management,3,bo59@asterion.example,AZ-WIN-01723;STU-WEB-01538;bhm-net-02888;ohi-win-02896;OHI-WOR-02344;az-lin-02880;stu-web-01021
+APP-013,Supply chain #2,Supply chain,3,bo21@asterion.example,STU-WIN-02540;bhm-web-02722;OHI-LIN-01388;LYO-WIN-01771;bhm-wor-01409
+APP-014,Engineering PLM #2,Engineering PLM,3,bo13@asterion.example,BHM-WOR-01262;SUZ-WEB-01541;suz-win-00889;lyo-wor-01852;suz-wor-00873;bhm-win-02150;bhm-lin-02214;stu-wor-01667;bhm-net-02020;OHI-WOR-00241
+APP-015,Finance #2,Finance,2,bo58@asterion.example,suz-web-02480;stu-net-00766;lyo-win-02467;stu-wor-02781;STU-NET-01314;stu-lin-00552;SUZ-WIN-00225;lyo-wor-00994;stu-win-02244;suz-net-00281;suz-web-02367
+APP-016,HR #2,HR,2,bo02@asterion.example,lyo-net-01967;BHM-WOR-02156;suz-net-02605;stu-win-01918;BHM-NET-00079;LYO-LIN-01114;suz-net-01830;MTY-NET-02963
+APP-017,Email & collaboration #2,Email & collaboration,2,bo52@asterion.example,SUZ-WIN-02607;az-web-01393;suz-web-01034
+APP-018,Customer portal #2,Customer portal,3,bo52@asterion.example,OHI-LIN-02564;suz-wor-01324;BHM-WOR-02783;bhm-wor-02631;lyo-wor-01852;OHI-NET-00499;SUZ-WEB-00218;ohi-net-01987;stu-web-01221
+APP-019,Warehouse management #2,Warehouse management,3,bo22@asterion.example,MTY-LIN-01665;LYO-WOR-01852;BHM-NET-02877;bhm-wor-02442;MTY-LIN-00435
+APP-020,Manufacturing execution #3,Manufacturing execution,4,bo56@asterion.example,MTY-WOR-00654;lyo-wor-02240;AZ-LIN-00628;OHI-WEB-00095;OHI-WOR-02836;bhm-lin-01124;STU-WEB-01423;bhm-lin-01818;AZ-WOR-00857;OHI-WIN-02935;MTY-WOR-00125
+APP-021,ERP #3,ERP,4,bo45@asterion.example,stu-lin-01595;STU-WOR-02781;LYO-WEB-00027;mty-net-01382;stu-lin-02024;STU-NET-01686;SUZ-WEB-02472;OHI-NET-01044
+APP-022,Quality management #3,Quality management,3,bo42@asterion.example,STU-WIN-02067;ohi-web-00842;lyo-win-02449;SUZ-WOR-00665;STU-LIN-01997;OHI-WIN-00293;suz-lin-01609
+APP-023,Supply chain #3,Supply chain,3,bo58@asterion.example,ohi-net-00888;BHM-WIN-00162;MTY-NET-00409;mty-web-02083;suz-lin-01064
+APP-024,Engineering PLM #3,Engineering PLM,3,bo41@asterion.example,MTY-LIN-02389;mty-net-02682;suz-win-00373;STU-LIN-01439;ohi-win-00514;SUZ-WOR-00560;mty-win-00670;ohi-web-01552;MTY-LIN-01778;LYO-WOR-02999;LYO-NET-02147
+APP-025,Finance #3,Finance,2,bo24@asterion.example,suz-wor-01795;BHM-WEB-00866;mty-win-00515;suz-net-00872;STU-LIN-00159;AZ-LIN-01056;MTY-WEB-00757
+APP-026,HR #3,HR,2,bo14@asterion.example,mty-net-02428;ohi-lin-02345;ohi-wor-01765;BHM-WOR-02992;MTY-WOR-02172;MTY-WIN-02142;BHM-WEB-01716;OHI-WEB-00268;MTY-WEB-01029
+APP-027,Email & collaboration #3,Email & collaboration,2,bo51@asterion.example,mty-web-02966;suz-web-01027;SUZ-WOR-02045;BHM-WOR-02804;bhm-web-02424;OHI-NET-00255
+APP-028,Customer portal #3,Customer portal,3,bo08@asterion.example,BHM-WIN-01170;lyo-wor-01946;ohi-win-00956;OHI-WEB-01814;MTY-WIN-00938;lyo-web-02987;bhm-wor-00855;BHM-WEB-01876
+APP-029,Warehouse management #3,Warehouse management,3,bo48@asterion.example,stu-lin-00215;OHI-NET-00063;OHI-WOR-01282;AZ-WOR-00794;stu-net-00206;bhm-wor-00315;STU-WEB-00566;MTY-LIN-01568;stu-win-02188
+APP-030,Manufacturing execution #4,Manufacturing execution,4,bo32@asterion.example,OHI-WEB-00677;BHM-WOR-02666;AZ-NET-01503;bhm-net-02392;OHI-LIN-02681;OHI-WEB-00365
+APP-031,ERP #4,ERP,4,bo55@asterion.example,lyo-web-02768;az-net-02766;suz-net-00352;lyo-win-01592;OHI-WIN-01783;ohi-wor-01746;OHI-LIN-02146;az-wor-00747;OHI-WEB-00031
+APP-032,Quality management #4,Quality management,3,bo44@asterion.example,SUZ-WEB-01121;mty-wor-01868;bhm-win-00346
+APP-033,Supply chain #4,Supply chain,3,bo38@asterion.example,ohi-wor-00886;suz-lin-02050;MTY-WOR-00426;suz-web-01543;SUZ-WOR-02103;bhm-web-02384;stu-lin-01155;SUZ-LIN-02084;SUZ-WOR-00873
+APP-034,Engineering PLM #4,Engineering PLM,3,bo19@asterion.example,SUZ-WOR-01705;SUZ-WOR-02628;bhm-net-02392;SUZ-WOR-02121;BHM-WOR-00777;MTY-LIN-00245
+APP-035,Finance #4,Finance,2,bo39@asterion.example,az-net-02721;MTY-WEB-00416;BHM-NET-02888;suz-web-00383;BHM-WEB-00266
+APP-036,HR #4,HR,2,bo14@asterion.example,BHM-NET-00174;mty-lin-02416;lyo-web-02093;ohi-net-02727
+APP-037,Email & collaboration #4,Email & collaboration,2,bo16@asterion.example,stu-win-01737;SUZ-WIN-01165;ohi-web-02288;mty-win-01032;BHM-WOR-00967
+APP-038,Customer portal #4,Customer portal,3,bo55@asterion.example,SUZ-LIN-00090;suz-net-02605;BHM-WIN-00135;MTY-WEB-02678;MTY-WEB-00416;suz-wor-02518;LYO-WEB-00213;stu-win-00093;stu-win-02772;lyo-net-01331;LYO-LIN-02015
+APP-039,Warehouse management #4,Warehouse management,3,bo25@asterion.example,BHM-WEB-00709;OHI-NET-02282;bhm-net-00606;SUZ-NET-02644;LYO-NET-01077;stu-win-00692;mty-web-01506;SUZ-NET-01551;SUZ-WOR-00018;LYO-WIN-01927
+APP-040,Manufacturing execution #5,Manufacturing execution,4,bo27@asterion.example,stu-win-00093;OHI-WEB-00871;LYO-NET-00295;bhm-lin-01468
+APP-041,ERP #5,ERP,4,bo58@asterion.example,lyo-win-02358;OHI-WEB-02281;suz-wor-01919;MTY-WEB-02252;stu-win-00901;BHM-WOR-02216
+APP-042,Quality management #5,Quality management,3,bo38@asterion.example,LYO-WIN-00959;BHM-WEB-00807;suz-win-02650;suz-net-01460
+APP-043,Supply chain #5,Supply chain,3,bo01@asterion.example,STU-WEB-02913;mty-web-02557;OHI-LIN-00748;BHM-WEB-01539;mty-win-01625;mty-web-02094;stu-wor-02303;lyo-win-00773;OHI-WIN-00452;SUZ-WIN-02202;AZ-WEB-01342
+APP-044,Engineering PLM #5,Engineering PLM,3,bo59@asterion.example,suz-lin-01774;suz-web-00538;MTY-WIN-02259
+APP-045,Finance #5,Finance,2,bo24@asterion.example,BHM-WOR-02718;SUZ-LIN-00090;ohi-web-02846;STU-LIN-01660;bhm-net-01154;STU-WEB-00843;OHI-WEB-01825
+APP-046,HR #5,HR,2,bo56@asterion.example,BHM-WOR-02380;ohi-win-02955;LYO-WEB-00894;MTY-WIN-02294;stu-net-00729;OHI-WOR-01329;ohi-wor-01656;mty-web-02574;stu-win-02973;mty-win-00733
+APP-047,Email & collaboration #5,Email & collaboration,2,bo24@asterion.example,STU-NET-02198;BHM-WIN-02838;bhm-wor-02369;BHM-NET-01706;bhm-wor-02804;OHI-WEB-02280;OHI-WOR-00772
+APP-048,Customer portal #5,Customer portal,3,bo47@asterion.example,bhm-win-02150;lyo-net-02178;bhm-wor-01532;OHI-LIN-02730
+APP-049,Warehouse management #5,Warehouse management,3,bo32@asterion.example,stu-win-00744;suz-win-01974;mty-lin-02098;mty-lin-01566;stu-net-00324;LYO-WOR-02110
+APP-050,Manufacturing execution #6,Manufacturing execution,4,bo28@asterion.example,AZ-WOR-00794;MTY-LIN-02499;MTY-NET-00256;lyo-win-00582
+APP-051,ERP #6,ERP,4,bo45@asterion.example,ohi-lin-00832;BHM-LIN-00856;ohi-wor-02287;LYO-WOR-01336;lyo-net-01498;SUZ-WIN-00783
+APP-052,Quality management #6,Quality management,3,bo16@asterion.example,MTY-WIN-01625;LYO-WIN-02109;ohi-wor-01525;bhm-win-01008;stu-net-00663;bhm-net-01755;STU-WEB-02765
+APP-053,Supply chain #6,Supply chain,3,bo08@asterion.example,stu-lin-02148;suz-web-01585;SUZ-WEB-01084;ohi-lin-01806;SUZ-WIN-01456;LYO-LIN-02889;BHM-WEB-02111;mty-lin-01195;suz-win-00924;STU-WIN-01284;STU-LIN-02738
+APP-054,Engineering PLM #6,Engineering PLM,3,bo52@asterion.example,STU-WIN-02244;MTY-NET-02682;MTY-WEB-00544;LYO-WEB-00027;bhm-web-00849;az-lin-02323;stu-win-01533;BHM-WOR-02893;lyo-wor-02759;lyo-net-00271;suz-win-02623
+APP-055,Finance #6,Finance,2,bo41@asterion.example,mty-lin-01195;STU-WEB-01106;bhm-net-01790;ohi-web-01152;MTY-LIN-00112;SUZ-LIN-01982;SUZ-WIN-01883;stu-win-00874
+APP-056,HR #6,HR,2,bo12@asterion.example,OHI-WOR-00241;AZ-WIN-00457;LYO-WOR-02240;ohi-web-00274;MTY-WEB-01856
+APP-057,Email & collaboration #6,Email & collaboration,2,bo25@asterion.example,ohi-web-02719;BHM-WIN-01373;LYO-WEB-02009;LYO-NET-02614;az-lin-02587;BHM-WIN-00996
+APP-058,Customer portal #6,Customer portal,3,bo22@asterion.example,lyo-wor-02232;MTY-LIN-01227;MTY-WOR-00280;ohi-web-00118;LYO-WEB-01103;BHM-LIN-00522;suz-win-01848
+APP-059,Warehouse management #6,Warehouse management,3,bo24@asterion.example,OHI-WEB-01552;lyo-net-01967;LYO-WEB-02085;suz-lin-02343;LYO-WOR-00973;mty-lin-01356;bhm-wor-01532;STU-WEB-01247;bhm-wor-00655;AZ-NET-01928;bhm-web-02478
+APP-060,Manufacturing execution #7,Manufacturing execution,4,bo32@asterion.example,suz-win-01138;mty-web-02200;BHM-WEB-02258;BHM-WIN-02435;STU-WIN-01229;MTY-WIN-02968;BHM-NET-02020;lyo-win-02468;STU-WIN-01935;suz-wor-02121;LYO-WOR-01956
+APP-061,ERP #7,ERP,4,bo07@asterion.example,OHI-LIN-00913;mty-wor-00510;LYO-NET-02212;suz-win-00261;mty-win-02806;stu-lin-02041;OHI-WOR-01270
+APP-062,Quality management #7,Quality management,3,bo40@asterion.example,ohi-win-02833;OHI-LIN-01819;SUZ-WOR-01740;BHM-LIN-00522;suz-wor-00859;suz-win-01780;az-win-00025;STU-WIN-01458;stu-web-01570
+APP-063,Supply chain #7,Supply chain,3,bo48@asterion.example,lyo-lin-01114;BHM-LIN-00071;suz-lin-01797;bhm-wor-00999;STU-WIN-00309;mty-wor-01601;mty-wor-01325;stu-net-01338;MTY-WIN-02048;STU-WEB-02647;LYO-WOR-00431
+APP-064,Engineering PLM #7,Engineering PLM,3,bo44@asterion.example,STU-WIN-02920;OHI-NET-00255;BHM-LIN-01787;OHI-NET-00499
+APP-065,Finance #7,Finance,2,bo02@asterion.example,OHI-LIN-02201;suz-wor-02613;BHM-NET-02969;MTY-WEB-00617;STU-WOR-02791;suz-win-00615
+APP-066,HR #7,HR,2,bo14@asterion.example,lyo-net-01164;OHI-NET-02269;OHI-WEB-00842;ohi-net-02942;lyo-net-00600;OHI-WOR-01406;suz-net-00304;OHI-LIN-01589;STU-WEB-01992;lyo-wor-00322
+APP-067,Email & collaboration #7,Email & collaboration,2,bo41@asterion.example,stu-wor-02959;SUZ-WIN-00743;MTY-WEB-01873;ohi-lin-02730;MTY-WEB-02639;suz-win-02974;STU-WOR-01069;stu-wor-01040;BHM-NET-02583
+APP-068,Customer portal #7,Customer portal,3,bo16@asterion.example,mty-win-01320;STU-WIN-02856;SUZ-WEB-01386;lyo-net-00720;bhm-wor-00723;bhm-web-01219;bhm-lin-00395;suz-win-02555;bhm-wor-00716
+APP-069,Warehouse management #7,Warehouse management,3,bo53@asterion.example,suz-net-01614;lyo-wor-00019;suz-win-02676;SUZ-WEB-02362;stu-web-02143;SUZ-LIN-00782;bhm-win-00776;MTY-WEB-02412;SUZ-WOR-02329;OHI-NET-00987
+APP-070,Manufacturing execution #8,Manufacturing execution,4,bo50@asterion.example,lyo-lin-00136;SUZ-WOR-02562;OHI-LIN-02336;az-lin-02065
+APP-071,ERP #8,ERP,4,bo01@asterion.example,SUZ-WOR-01822;lyo-lin-00601;bhm-lin-00115;OHI-NET-01626
+APP-072,Quality management #8,Quality management,3,bo38@asterion.example,BHM-WIN-01373;STU-NET-01314;OHI-WEB-00516;suz-win-00924
+APP-073,Supply chain #8,Supply chain,3,bo23@asterion.example,bhm-web-00351;SUZ-LIN-01855;mty-web-00404;SUZ-LIN-01277;ohi-net-02785
+APP-074,Engineering PLM #8,Engineering PLM,3,bo35@asterion.example,MTY-LIN-01628;BHM-WOR-00466;bhm-win-02842;lyo-web-00474;mty-wor-02038;STU-NET-02900;suz-web-00524;MTY-WEB-00399;bhm-web-01236;mty-web-00963;OHI-WEB-02637
+APP-075,Finance #8,Finance,2,bo37@asterion.example,STU-WEB-02072;MTY-LIN-00846;suz-win-00373;suz-wor-01004;STU-WEB-00273;ohi-win-00956;suz-win-00972;bhm-net-02270;bhm-web-02703;stu-win-01737;LYO-WEB-01707
+APP-076,HR #8,HR,2,bo06@asterion.example,bhm-lin-02619;lyo-win-01453;mty-win-00908;lyo-win-01676;SUZ-WIN-01974;stu-wor-02208
+APP-077,Email & collaboration #8,Email & collaboration,2,bo38@asterion.example,bhm-web-00807;mty-lin-00379;LYO-WOR-02029;bhm-web-01546
+APP-078,Customer portal #8,Customer portal,3,bo41@asterion.example,stu-wor-01209;bhm-wor-02216;STU-WEB-00691;ohi-net-00142
+APP-079,Warehouse management #8,Warehouse management,3,bo48@asterion.example,STU-WOR-01632;bhm-web-01840;LYO-WOR-02733;stu-win-01370;STU-NET-01720;MTY-WOR-01739

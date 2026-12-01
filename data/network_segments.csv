@@ -1,0 +1,75 @@
+segment_id,facility_id,zone,internet_exposed,separated_from_it
+SEG-STU-CO0,FAC-STU,Corporate,False,True
+SEG-STU-CO1,FAC-STU,Corporate,False,True
+SEG-STU-CO2,FAC-STU,Corporate,False,True
+SEG-STU-CO3,FAC-STU,Corporate,False,True
+SEG-STU-DM0,FAC-STU,DMZ,True,True
+SEG-STU-PR0,FAC-STU,Production IT,False,True
+SEG-STU-PR1,FAC-STU,Production IT,False,True
+SEG-STU-OT0,FAC-STU,OT cell,False,True
+SEG-STU-OT1,FAC-STU,OT cell,False,True
+SEG-STU-OT2,FAC-STU,OT cell,False,False
+SEG-STU-OT3,FAC-STU,OT cell,False,True
+SEG-STU-OT4,FAC-STU,OT cell,False,True
+SEG-LYO-CO0,FAC-LYO,Corporate,False,True
+SEG-LYO-CO1,FAC-LYO,Corporate,False,True
+SEG-LYO-CO2,FAC-LYO,Corporate,False,True
+SEG-LYO-CO3,FAC-LYO,Corporate,False,True
+SEG-LYO-DM0,FAC-LYO,DMZ,True,True
+SEG-LYO-PR0,FAC-LYO,Production IT,False,True
+SEG-LYO-PR1,FAC-LYO,Production IT,False,True
+SEG-LYO-OT0,FAC-LYO,OT cell,False,True
+SEG-LYO-OT1,FAC-LYO,OT cell,False,True
+SEG-LYO-OT2,FAC-LYO,OT cell,False,True
+SEG-LYO-OT3,FAC-LYO,OT cell,False,True
+SEG-LYO-OT4,FAC-LYO,OT cell,False,True
+SEG-BHM-CO0,FAC-BHM,Corporate,False,True
+SEG-BHM-CO1,FAC-BHM,Corporate,False,True
+SEG-BHM-CO2,FAC-BHM,Corporate,False,True
+SEG-BHM-CO3,FAC-BHM,Corporate,False,True
+SEG-BHM-DM0,FAC-BHM,DMZ,True,True
+SEG-BHM-PR0,FAC-BHM,Production IT,False,True
+SEG-BHM-PR1,FAC-BHM,Production IT,False,True
+SEG-BHM-OT0,FAC-BHM,OT cell,False,True
+SEG-BHM-OT1,FAC-BHM,OT cell,False,False
+SEG-BHM-OT2,FAC-BHM,OT cell,False,False
+SEG-BHM-OT3,FAC-BHM,OT cell,False,True
+SEG-BHM-OT4,FAC-BHM,OT cell,False,True
+SEG-OHI-CO0,FAC-OHI,Corporate,False,True
+SEG-OHI-CO1,FAC-OHI,Corporate,False,True
+SEG-OHI-CO2,FAC-OHI,Corporate,False,True
+SEG-OHI-CO3,FAC-OHI,Corporate,False,True
+SEG-OHI-DM0,FAC-OHI,DMZ,True,True
+SEG-OHI-PR0,FAC-OHI,Production IT,False,True
+SEG-OHI-PR1,FAC-OHI,Production IT,False,True
+SEG-OHI-OT0,FAC-OHI,OT cell,False,True
+SEG-OHI-OT1,FAC-OHI,OT cell,False,False
+SEG-OHI-OT2,FAC-OHI,OT cell,False,True
+SEG-OHI-OT3,FAC-OHI,OT cell,False,True
+SEG-OHI-OT4,FAC-OHI,OT cell,False,True
+SEG-MTY-CO0,FAC-MTY,Corporate,False,True
+SEG-MTY-CO1,FAC-MTY,Corporate,True,True
+SEG-MTY-CO2,FAC-MTY,Corporate,False,True
+SEG-MTY-CO3,FAC-MTY,Corporate,False,True
+SEG-MTY-DM0,FAC-MTY,DMZ,True,True
+SEG-MTY-PR0,FAC-MTY,Production IT,False,True
+SEG-MTY-PR1,FAC-MTY,Production IT,False,True
+SEG-MTY-OT0,FAC-MTY,OT cell,False,False
+SEG-MTY-OT1,FAC-MTY,OT cell,False,True
+SEG-MTY-OT2,FAC-MTY,OT cell,False,False
+SEG-MTY-OT3,FAC-MTY,OT cell,False,True
+SEG-MTY-OT4,FAC-MTY,OT cell,False,True
+SEG-SUZ-CO0,FAC-SUZ,Corporate,False,True
+SEG-SUZ-CO1,FAC-SUZ,Corporate,True,True
+SEG-SUZ-CO2,FAC-SUZ,Corporate,False,True
+SEG-SUZ-CO3,FAC-SUZ,Corporate,False,True
+SEG-SUZ-DM0,FAC-SUZ,DMZ,True,True
+SEG-SUZ-PR0,FAC-SUZ,Production IT,False,True
+SEG-SUZ-PR1,FAC-SUZ,Production IT,False,True
+SEG-SUZ-OT0,FAC-SUZ,OT cell,False,True
+SEG-SUZ-OT1,FAC-SUZ,OT cell,False,False
+SEG-SUZ-OT2,FAC-SUZ,OT cell,False,False
+SEG-SUZ-OT3,FAC-SUZ,OT cell,False,False
+SEG-SUZ-OT4,FAC-SUZ,OT cell,False,False
+SEG-CLOUD-0,CLOUD,Cloud,True,True
+SEG-CLOUD-1,CLOUD,Cloud,True,True

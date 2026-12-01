@@ -1,0 +1,181 @@
+control_id,segment_id,control_type,effectiveness,last_assessed
+CTL-0000,SEG-STU-CO0,Firewall / segmentation,effective,2026-02-25
+CTL-0001,SEG-STU-CO0,EDR,unknown,2025-05-05
+CTL-0002,SEG-STU-CO0,Network monitoring,partially effective,2026-01-12
+CTL-0003,SEG-STU-CO0,Application allowlisting,effective,2025-09-04
+CTL-0004,SEG-STU-CO1,Firewall / segmentation,effective,2026-10-07
+CTL-0005,SEG-STU-CO1,EDR,unknown,2026-02-11
+CTL-0006,SEG-STU-CO1,Network monitoring,partially effective,2026-11-02
+CTL-0007,SEG-STU-CO2,Firewall / segmentation,effective,2026-04-21
+CTL-0008,SEG-STU-CO3,Firewall / segmentation,effective,2025-10-25
+CTL-0009,SEG-STU-CO3,Network monitoring,effective,2026-07-04
+CTL-0010,SEG-STU-DM0,Firewall / segmentation,partially effective,2026-10-01
+CTL-0011,SEG-STU-DM0,EDR,effective,2026-03-01
+CTL-0012,SEG-STU-DM0,Network monitoring,unknown,2025-10-22
+CTL-0013,SEG-STU-DM0,Application allowlisting,effective,2025-12-28
+CTL-0014,SEG-STU-PR0,EDR,effective,2025-05-14
+CTL-0015,SEG-STU-PR0,Network monitoring,unknown,2026-10-22
+CTL-0016,SEG-STU-PR0,Application allowlisting,effective,2026-09-19
+CTL-0017,SEG-STU-PR1,EDR,partially effective,2025-11-20
+CTL-0018,SEG-STU-PR1,Network monitoring,effective,2025-03-07
+CTL-0019,SEG-STU-OT0,Network monitoring,unknown,2025-11-24
+CTL-0020,SEG-STU-OT0,Application allowlisting,unknown,2025-06-24
+CTL-0021,SEG-STU-OT1,Firewall / segmentation,effective,2025-05-09
+CTL-0022,SEG-STU-OT1,Application allowlisting,partially effective,2025-12-16
+CTL-0023,SEG-STU-OT2,Firewall / segmentation,unknown,2025-05-21
+CTL-0024,SEG-STU-OT2,Network monitoring,effective,2025-03-03
+CTL-0025,SEG-STU-OT2,Application allowlisting,effective,2026-03-10
+CTL-0026,SEG-STU-OT3,Network monitoring,effective,2026-08-10
+CTL-0027,SEG-STU-OT4,Firewall / segmentation,unknown,2026-05-11
+CTL-0028,SEG-STU-OT4,Network monitoring,partially effective,2025-03-10
+CTL-0029,SEG-LYO-CO0,Firewall / segmentation,effective,2025-03-12
+CTL-0030,SEG-LYO-CO0,Network monitoring,unknown,2026-09-07
+CTL-0031,SEG-LYO-CO0,Application allowlisting,partially effective,2026-09-26
+CTL-0032,SEG-LYO-CO1,EDR,unknown,2025-08-06
+CTL-0033,SEG-LYO-CO1,Application allowlisting,unknown,2025-08-08
+CTL-0034,SEG-LYO-CO2,Firewall / segmentation,effective,2025-07-02
+CTL-0035,SEG-LYO-CO2,EDR,effective,2026-06-27
+CTL-0036,SEG-LYO-CO3,Firewall / segmentation,partially effective,2025-03-04
+CTL-0037,SEG-LYO-CO3,EDR,partially effective,2025-12-21
+CTL-0038,SEG-LYO-CO3,Network monitoring,unknown,2025-06-16
+CTL-0039,SEG-LYO-CO3,Application allowlisting,partially effective,2025-12-30
+CTL-0040,SEG-LYO-DM0,Firewall / segmentation,effective,2025-08-08
+CTL-0041,SEG-LYO-PR0,Firewall / segmentation,unknown,2026-02-05
+CTL-0042,SEG-LYO-PR0,Application allowlisting,unknown,2026-04-23
+CTL-0043,SEG-LYO-PR1,Firewall / segmentation,effective,2026-10-11
+CTL-0044,SEG-LYO-PR1,EDR,effective,2025-02-04
+CTL-0045,SEG-LYO-PR1,Network monitoring,effective,2026-07-07
+CTL-0046,SEG-LYO-PR1,Application allowlisting,effective,2026-08-25
+CTL-0047,SEG-LYO-OT0,Firewall / segmentation,effective,2025-08-08
+CTL-0048,SEG-LYO-OT0,Application allowlisting,unknown,2026-01-18
+CTL-0049,SEG-LYO-OT1,Firewall / segmentation,effective,2025-08-21
+CTL-0050,SEG-LYO-OT1,Network monitoring,effective,2026-06-03
+CTL-0051,SEG-LYO-OT2,Network monitoring,effective,2025-05-15
+CTL-0052,SEG-LYO-OT2,Application allowlisting,effective,2026-04-21
+CTL-0053,SEG-LYO-OT3,Network monitoring,unknown,2025-09-11
+CTL-0054,SEG-LYO-OT4,Firewall / segmentation,unknown,2025-06-19
+CTL-0055,SEG-LYO-OT4,Network monitoring,partially effective,2025-03-21
+CTL-0056,SEG-LYO-OT4,Application allowlisting,partially effective,2025-05-21
+CTL-0057,SEG-BHM-CO0,Firewall / segmentation,partially effective,2026-09-07
+CTL-0058,SEG-BHM-CO0,Application allowlisting,unknown,2026-04-12
+CTL-0059,SEG-BHM-CO1,EDR,effective,2025-04-01
+CTL-0060,SEG-BHM-CO1,Network monitoring,effective,2026-07-23
+CTL-0061,SEG-BHM-CO2,Firewall / segmentation,effective,2025-10-24
+CTL-0062,SEG-BHM-CO2,EDR,partially effective,2025-10-03
+CTL-0063,SEG-BHM-CO2,Network monitoring,effective,2026-09-04
+CTL-0064,SEG-BHM-CO2,Application allowlisting,unknown,2025-11-20
+CTL-0065,SEG-BHM-CO3,Firewall / segmentation,partially effective,2026-02-28
+CTL-0066,SEG-BHM-CO3,EDR,effective,2026-06-22
+CTL-0067,SEG-BHM-CO3,Network monitoring,effective,2026-04-01
+CTL-0068,SEG-BHM-DM0,Firewall / segmentation,effective,2026-07-23
+CTL-0069,SEG-BHM-DM0,Network monitoring,effective,2026-09-20
+CTL-0070,SEG-BHM-DM0,Application allowlisting,effective,2025-06-28
+CTL-0071,SEG-BHM-PR0,Firewall / segmentation,effective,2025-03-05
+CTL-0072,SEG-BHM-PR0,Network monitoring,effective,2026-10-29
+CTL-0073,SEG-BHM-PR1,Firewall / segmentation,unknown,2026-01-20
+CTL-0074,SEG-BHM-PR1,EDR,unknown,2026-09-25
+CTL-0075,SEG-BHM-PR1,Application allowlisting,effective,2025-06-01
+CTL-0076,SEG-BHM-OT0,Firewall / segmentation,partially effective,2025-02-08
+CTL-0077,SEG-BHM-OT0,Network monitoring,effective,2025-06-14
+CTL-0078,SEG-BHM-OT0,Application allowlisting,unknown,2025-09-04
+CTL-0079,SEG-BHM-OT1,Firewall / segmentation,effective,2025-03-12
+CTL-0080,SEG-BHM-OT1,Application allowlisting,unknown,2026-02-09
+CTL-0081,SEG-BHM-OT3,Firewall / segmentation,partially effective,2025-01-03
+CTL-0082,SEG-BHM-OT3,Network monitoring,unknown,2025-10-06
+CTL-0083,SEG-BHM-OT4,Firewall / segmentation,effective,2025-06-14
+CTL-0084,SEG-BHM-OT4,Network monitoring,effective,2026-03-24
+CTL-0085,SEG-BHM-OT4,Application allowlisting,effective,2025-04-16
+CTL-0086,SEG-OHI-CO0,Firewall / segmentation,unknown,2025-06-06
+CTL-0087,SEG-OHI-CO0,Application allowlisting,effective,2026-02-25
+CTL-0088,SEG-OHI-CO1,Network monitoring,unknown,2025-03-01
+CTL-0089,SEG-OHI-CO2,Firewall / segmentation,effective,2025-04-29
+CTL-0090,SEG-OHI-CO2,Network monitoring,effective,2025-11-13
+CTL-0091,SEG-OHI-CO2,Application allowlisting,unknown,2025-10-17
+CTL-0092,SEG-OHI-CO3,Firewall / segmentation,unknown,2025-06-19
+CTL-0093,SEG-OHI-CO3,Network monitoring,partially effective,2026-06-17
+CTL-0094,SEG-OHI-CO3,Application allowlisting,effective,2026-02-19
+CTL-0095,SEG-OHI-DM0,EDR,effective,2026-04-13
+CTL-0096,SEG-OHI-PR0,EDR,effective,2025-06-23
+CTL-0097,SEG-OHI-PR0,Network monitoring,effective,2026-06-10
+CTL-0098,SEG-OHI-PR0,Application allowlisting,effective,2026-07-20
+CTL-0099,SEG-OHI-PR1,EDR,effective,2026-07-15
+CTL-0100,SEG-OHI-PR1,Network monitoring,effective,2026-05-18
+CTL-0101,SEG-OHI-PR1,Application allowlisting,partially effective,2025-11-18
+CTL-0102,SEG-OHI-OT0,Firewall / segmentation,partially effective,2025-01-04
+CTL-0103,SEG-OHI-OT1,Firewall / segmentation,effective,2026-02-15
+CTL-0104,SEG-OHI-OT1,Network monitoring,unknown,2025-01-25
+CTL-0105,SEG-OHI-OT1,Application allowlisting,unknown,2025-02-09
+CTL-0106,SEG-OHI-OT2,Firewall / segmentation,partially effective,2026-01-15
+CTL-0107,SEG-OHI-OT2,Application allowlisting,effective,2025-12-08
+CTL-0108,SEG-OHI-OT3,Firewall / segmentation,effective,2025-11-27
+CTL-0109,SEG-OHI-OT3,Network monitoring,unknown,2026-06-04
+CTL-0110,SEG-MTY-CO0,EDR,unknown,2026-03-26
+CTL-0111,SEG-MTY-CO0,Network monitoring,unknown,2026-04-20
+CTL-0112,SEG-MTY-CO0,Application allowlisting,unknown,2025-04-21
+CTL-0113,SEG-MTY-CO1,Firewall / segmentation,unknown,2025-10-02
+CTL-0114,SEG-MTY-CO1,EDR,partially effective,2026-05-06
+CTL-0115,SEG-MTY-CO1,Application allowlisting,unknown,2026-09-10
+CTL-0116,SEG-MTY-CO2,Firewall / segmentation,unknown,2026-01-02
+CTL-0117,SEG-MTY-CO2,EDR,unknown,2025-07-22
+CTL-0118,SEG-MTY-CO2,Network monitoring,effective,2026-11-10
+CTL-0119,SEG-MTY-CO3,Firewall / segmentation,partially effective,2025-07-29
+CTL-0120,SEG-MTY-CO3,EDR,partially effective,2025-11-15
+CTL-0121,SEG-MTY-CO3,Network monitoring,unknown,2025-06-06
+CTL-0122,SEG-MTY-CO3,Application allowlisting,unknown,2025-06-10
+CTL-0123,SEG-MTY-DM0,Firewall / segmentation,unknown,2025-12-28
+CTL-0124,SEG-MTY-DM0,EDR,unknown,2025-01-28
+CTL-0125,SEG-MTY-DM0,Network monitoring,partially effective,2026-09-15
+CTL-0126,SEG-MTY-PR0,Firewall / segmentation,partially effective,2026-08-23
+CTL-0127,SEG-MTY-PR0,EDR,effective,2025-09-08
+CTL-0128,SEG-MTY-PR0,Network monitoring,effective,2026-11-04
+CTL-0129,SEG-MTY-PR1,Firewall / segmentation,partially effective,2026-07-02
+CTL-0130,SEG-MTY-PR1,Application allowlisting,unknown,2026-07-30
+CTL-0131,SEG-MTY-OT0,Firewall / segmentation,unknown,2025-12-30
+CTL-0132,SEG-MTY-OT0,Network monitoring,partially effective,2026-02-01
+CTL-0133,SEG-MTY-OT0,Application allowlisting,effective,2026-02-08
+CTL-0134,SEG-MTY-OT1,Network monitoring,partially effective,2026-09-23
+CTL-0135,SEG-MTY-OT1,Application allowlisting,effective,2025-06-16
+CTL-0136,SEG-MTY-OT2,Network monitoring,unknown,2026-09-12
+CTL-0137,SEG-MTY-OT2,Application allowlisting,unknown,2025-05-27
+CTL-0138,SEG-MTY-OT3,Firewall / segmentation,effective,2025-04-06
+CTL-0139,SEG-MTY-OT3,Network monitoring,partially effective,2025-04-05
+CTL-0140,SEG-MTY-OT3,Application allowlisting,partially effective,2026-05-25
+CTL-0141,SEG-MTY-OT4,Firewall / segmentation,effective,2025-10-11
+CTL-0142,SEG-MTY-OT4,Network monitoring,effective,2026-05-27
+CTL-0143,SEG-SUZ-CO0,Firewall / segmentation,effective,2026-01-23
+CTL-0144,SEG-SUZ-CO0,EDR,partially effective,2025-06-04
+CTL-0145,SEG-SUZ-CO0,Application allowlisting,effective,2025-02-05
+CTL-0146,SEG-SUZ-CO1,EDR,partially effective,2026-08-15
+CTL-0147,SEG-SUZ-CO1,Application allowlisting,partially effective,2026-09-23
+CTL-0148,SEG-SUZ-CO2,Firewall / segmentation,effective,2026-05-07
+CTL-0149,SEG-SUZ-CO2,Network monitoring,unknown,2025-04-27
+CTL-0150,SEG-SUZ-CO2,Application allowlisting,effective,2025-08-20
+CTL-0151,SEG-SUZ-CO3,Firewall / segmentation,effective,2025-11-05
+CTL-0152,SEG-SUZ-CO3,Application allowlisting,unknown,2025-10-03
+CTL-0153,SEG-SUZ-DM0,Firewall / segmentation,effective,2025-05-05
+CTL-0154,SEG-SUZ-DM0,EDR,effective,2026-03-10
+CTL-0155,SEG-SUZ-DM0,Network monitoring,partially effective,2025-08-31
+CTL-0156,SEG-SUZ-DM0,Application allowlisting,partially effective,2026-07-05
+CTL-0157,SEG-SUZ-PR0,Firewall / segmentation,effective,2025-11-20
+CTL-0158,SEG-SUZ-PR0,Network monitoring,effective,2026-06-06
+CTL-0159,SEG-SUZ-PR0,Application allowlisting,effective,2026-05-21
+CTL-0160,SEG-SUZ-PR1,Network monitoring,effective,2026-10-12
+CTL-0161,SEG-SUZ-OT0,Firewall / segmentation,unknown,2026-04-07
+CTL-0162,SEG-SUZ-OT0,Network monitoring,partially effective,2025-05-15
+CTL-0163,SEG-SUZ-OT1,Firewall / segmentation,effective,2025-06-07
+CTL-0164,SEG-SUZ-OT1,Network monitoring,partially effective,2026-09-25
+CTL-0165,SEG-SUZ-OT1,Application allowlisting,partially effective,2026-08-07
+CTL-0166,SEG-SUZ-OT2,Firewall / segmentation,effective,2026-03-12
+CTL-0167,SEG-SUZ-OT2,Network monitoring,unknown,2026-07-16
+CTL-0168,SEG-SUZ-OT2,Application allowlisting,effective,2026-02-12
+CTL-0169,SEG-SUZ-OT3,Firewall / segmentation,effective,2026-07-22
+CTL-0170,SEG-SUZ-OT3,Network monitoring,effective,2026-10-26
+CTL-0171,SEG-SUZ-OT4,Firewall / segmentation,partially effective,2026-05-12
+CTL-0172,SEG-SUZ-OT4,Network monitoring,effective,2025-12-26
+CTL-0173,SEG-SUZ-OT4,Application allowlisting,unknown,2025-05-05
+CTL-0174,SEG-CLOUD-0,EDR,effective,2026-10-24
+CTL-0175,SEG-CLOUD-0,Network monitoring,unknown,2025-08-17
+CTL-0176,SEG-CLOUD-0,Application allowlisting,unknown,2026-10-12
+CTL-0177,SEG-CLOUD-1,Firewall / segmentation,effective,2025-03-19
+CTL-0178,SEG-CLOUD-1,EDR,unknown,2025-08-06
+CTL-0179,SEG-CLOUD-1,Application allowlisting,partially effective,2025-02-27
