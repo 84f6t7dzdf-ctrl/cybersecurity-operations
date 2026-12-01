@@ -58,3 +58,15 @@ def test_business_ranking_beats_cvss_on_past_incidents(d, scored):
     f, _ = scored
     bt = P.backtest(f, d).set_index("method")
     assert bt.loc["Business risk", "median rank"] < bt.loc["CVSS severity", "median rank"]
+
+
+def test_investment_options_vs_baseline(d):
+    from asterion import scenarios as S
+    t = S.compare(d, ["segmentation", "contractors", "windows"], weeks=4, sites=["FAC-MTY"])
+    assert t.option.iloc[0].startswith("Baseline")
+    assert t.risk_reduction_vs_baseline.iloc[0] == 0
+    # Each option costs money and does not increase residual risk
+    assert (t.cost_gbp.iloc[1:] > 0).all()
+    assert (t.residual.iloc[1:] <= t.residual.iloc[0] + 1e-9).all()
+    # Combined row present when more than one option is chosen
+    assert t.option.iloc[-1].startswith("Combined")
