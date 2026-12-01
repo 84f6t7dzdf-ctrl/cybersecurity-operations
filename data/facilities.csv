@@ -1,0 +1,7 @@
+facility_id,facility_name,country,downtime_cost_per_hour_gbp,window_hours,next_shutdown,cost_estimate_confidence
+FAC-STU,Stuttgart Precision Components,DE,185000,16,2026-12-13,high
+FAC-LYO,Lyon Turbine Assembly,FR,140000,24,2027-01-11,high
+FAC-BHM,Birmingham Castings,UK,95000,12,2026-12-07,medium
+FAC-OHI,Ohio Fabrication,US,120000,20,2026-12-28,medium
+FAC-MTY,Monterrey Machining (acquired 2024),MX,60000,12,2027-01-25,low
+FAC-SUZ,Suzhou Electronics (acquired 2023),CN,110000,16,2026-12-20,medium

@@ -1,0 +1,49 @@
+staff_id,skill,remediation_hours_per_week,day_rate_gbp
+S00,IT patching,6,750
+S01,Network,6,550
+S02,Detection & response,10,550
+S03,Detection & response,8,900
+S04,IT patching,6,900
+S05,IT patching,10,900
+S06,Detection & response,6,900
+S07,IT patching,8,550
+S08,OT engineering,6,900
+S09,Detection & response,6,900
+S10,Network,4,650
+S11,Detection & response,8,550
+S12,IT patching,6,750
+S13,Detection & response,6,750
+S14,IT patching,4,900
+S15,OT engineering,10,550
+S16,Network,10,750
+S17,IT patching,6,750
+S18,IT patching,6,550
+S19,Detection & response,4,550
+S20,Detection & response,4,750
+S21,IT patching,8,650
+S22,Detection & response,6,750
+S23,IT patching,10,550
+S24,Network,6,750
+S25,IT patching,10,650
+S26,Detection & response,10,900
+S27,OT engineering,8,900
+S28,IT patching,6,650
+S29,Detection & response,4,650
+S30,Detection & response,6,550
+S31,IT patching,8,650
+S32,IT patching,8,650
+S33,OT engineering,6,550
+S34,IT patching,8,650
+S35,IT patching,8,650
+S36,Detection & response,4,650
+S37,Detection & response,10,900
+S38,OT engineering,6,650
+S39,IT patching,8,550
+S40,Detection & response,6,550
+S41,IT patching,8,750
+S42,Detection & response,8,750
+S43,OT engineering,6,750
+S44,Network,6,750
+S45,Detection & response,8,750
+S46,Detection & response,10,550
+S47,Network,10,750

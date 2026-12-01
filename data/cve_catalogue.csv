@@ -1,0 +1,400 @@
+cve_id,applies_to,vendor,product,affected_firmware,cvss,epss,kev,patch_available,fix_id
+CVE-2022-17301,OT,Sigma Automation,PLC,v2.2;v4.8,6.8,0.1059,False,True,FIX-PLC-000
+CVE-2025-16844,OT,Sigma Automation,HMI,v2.7;v3.7;v4.3,7.9,0.097,False,True,FIX-HMI-000
+CVE-2025-34406,OT,Norland Controls,SCADA server,v3.3;v4.3;v4.6,7.5,0.009,False,True,FIX-SCA-000
+CVE-2025-48528,OT,Generic,Engineering workstation,v2.2;v2.4;v3.6,6.2,0.003,False,False,FIX-ENG-000
+CVE-2023-29863,OT,Kuroda Robotics,Robot controller,v2.8;v3.2;v4.6,5.7,0.1289,False,True,FIX-ROB-001
+CVE-2021-11165,OT,Norland Controls,Historian,v2.8;v4.1;v4.5,5.3,0.0225,False,False,FIX-HIS-001
+CVE-2022-30575,OT,Sigma Automation,PLC,v3.7;v4.1;v4.5,6.8,0.0514,False,True,FIX-PLC-001
+CVE-2020-47538,OT,Sigma Automation,HMI,v2.0;v2.6;v3.6,7.3,0.0035,False,False,FIX-HMI-001
+CVE-2020-10211,OT,Norland Controls,SCADA server,v3.3;v4.3;v4.4,5.7,0.0271,False,True,FIX-SCA-002
+CVE-2025-36123,OT,Generic,Engineering workstation,v3.6;v4.6;v4.8,4.6,0.1908,False,True,FIX-ENG-002
+CVE-2025-25111,OT,Kuroda Robotics,Robot controller,v3.5;v3.7;v4.4,4.3,0.0539,False,False,FIX-ROB-002
+CVE-2021-13146,OT,Norland Controls,Historian,v2.1;v2.7;v3.7,7.1,0.0053,False,True,FIX-HIS-002
+CVE-2024-37059,OT,Sigma Automation,PLC,v2.3;v4.0,7.4,0.0015,False,False,FIX-PLC-003
+CVE-2026-12883,OT,Sigma Automation,HMI,v3.1;v4.2;v4.5,6.1,0.1562,False,False,FIX-HMI-003
+CVE-2026-45503,OT,Norland Controls,SCADA server,v2.4;v3.0;v3.7,7.9,0.0174,False,False,FIX-SCA-003
+CVE-2026-21914,OT,Generic,Engineering workstation,v2.7;v3.3;v4.7,9.2,0.5768,True,False,FIX-ENG-003
+CVE-2021-36853,OT,Kuroda Robotics,Robot controller,v2.1;v4.1;v4.7,6.8,0.0005,False,True,FIX-ROB-004
+CVE-2023-12776,OT,Norland Controls,Historian,v3.4;v4.1;v4.7,5.2,0.0151,False,True,FIX-HIS-004
+CVE-2025-42003,OT,Sigma Automation,PLC,v2.1;v3.1;v3.8,5.5,0.1319,False,True,FIX-PLC-004
+CVE-2019-11168,OT,Sigma Automation,HMI,v3.5;v4.6;v4.8,7.8,0.5003,True,False,FIX-HMI-004
+CVE-2026-15370,OT,Norland Controls,SCADA server,v2.4;v2.6;v3.7,6.1,0.0495,False,True,FIX-SCA-005
+CVE-2022-17216,OT,Generic,Engineering workstation,v3.3;v3.4;v3.8,6.7,0.0079,False,True,FIX-ENG-005
+CVE-2021-45321,OT,Kuroda Robotics,Robot controller,v3.3;v3.6;v3.8,5.6,0.0025,False,True,FIX-ROB-005
+CVE-2026-48561,OT,Norland Controls,Historian,v2.7;v4.5;v4.6,6.4,0.0041,False,True,FIX-HIS-005
+CVE-2020-25516,OT,Sigma Automation,PLC,v3.2;v3.3;v4.3,5.5,0.0016,False,True,FIX-PLC-006
+CVE-2025-37556,OT,Sigma Automation,HMI,v3.3;v4.2;v4.4,5.7,0.0036,False,False,FIX-HMI-006
+CVE-2025-21618,OT,Norland Controls,SCADA server,v2.5;v2.7;v4.6,7.9,0.0023,False,True,FIX-SCA-006
+CVE-2025-22044,OT,Generic,Engineering workstation,v2.2;v2.4;v3.1,4.6,0.2004,False,True,FIX-ENG-006
+CVE-2025-46668,OT,Kuroda Robotics,Robot controller,v3.4;v4.5;v4.6,7.1,0.0029,False,False,FIX-ROB-007
+CVE-2023-21442,OT,Norland Controls,Historian,v3.1;v3.6,4.2,0.0076,False,False,FIX-HIS-007
+CVE-2022-29466,OT,Sigma Automation,PLC,v2.0;v3.2;v3.3,6.8,0.5018,True,True,FIX-PLC-007
+CVE-2023-38643,OT,Sigma Automation,HMI,v2.4;v3.6;v4.6,5.6,0.0007,False,False,FIX-HMI-007
+CVE-2020-39531,OT,Norland Controls,SCADA server,v2.2;v3.2;v4.4,10.0,0.0134,False,True,FIX-SCA-008
+CVE-2020-26138,OT,Generic,Engineering workstation,v2.0;v3.3;v4.5,6.4,0.0197,False,True,FIX-ENG-008
+CVE-2024-25230,OT,Kuroda Robotics,Robot controller,v3.0;v3.4;v4.8,5.9,0.2002,False,True,FIX-ROB-008
+CVE-2019-47997,OT,Norland Controls,Historian,v2.0;v2.6;v3.3,6.9,0.0238,False,True,FIX-HIS-008
+CVE-2021-20434,OT,Sigma Automation,PLC,v3.0;v3.2;v4.3,6.9,0.038,False,False,FIX-PLC-009
+CVE-2022-49535,OT,Sigma Automation,HMI,v2.2;v2.4;v4.8,6.5,0.5,True,True,FIX-HMI-009
+CVE-2021-16298,OT,Norland Controls,SCADA server,v3.4;v3.6;v4.5,4.9,0.1262,False,True,FIX-SCA-009
+CVE-2025-47093,OT,Generic,Engineering workstation,v3.0;v4.1;v4.3,8.5,0.2395,False,False,FIX-ENG-009
+CVE-2025-13986,OT,Kuroda Robotics,Robot controller,v4.1;v4.5;v4.6,7.5,0.0052,False,True,FIX-ROB-010
+CVE-2021-10855,OT,Norland Controls,Historian,v2.2;v3.5;v4.8,4.6,0.0604,False,True,FIX-HIS-010
+CVE-2022-37963,OT,Sigma Automation,PLC,v2.0;v2.2;v4.2,8.5,0.0008,False,False,FIX-PLC-010
+CVE-2024-41993,OT,Sigma Automation,HMI,v2.4;v2.5;v3.7,5.0,0.0047,False,True,FIX-HMI-010
+CVE-2023-10520,OT,Norland Controls,SCADA server,v2.2;v3.2;v4.0,7.7,0.5421,False,True,FIX-SCA-011
+CVE-2021-48160,OT,Generic,Engineering workstation,v2.4;v2.5;v3.8,4.6,0.002,False,True,FIX-ENG-011
+CVE-2022-33891,OT,Kuroda Robotics,Robot controller,v3.2;v3.7;v4.5,4.3,0.1688,False,False,FIX-ROB-011
+CVE-2019-30528,OT,Norland Controls,Historian,v2.4;v3.4;v4.1,4.9,0.0005,False,False,FIX-HIS-011
+CVE-2020-20029,OT,Sigma Automation,PLC,v3.1;v3.2;v3.5,5.7,0.0072,False,False,FIX-PLC-012
+CVE-2022-46684,OT,Sigma Automation,HMI,v2.2;v2.5,4.1,0.4498,False,True,FIX-HMI-012
+CVE-2020-29943,OT,Norland Controls,SCADA server,v2.3;v4.3,5.6,0.0014,False,False,FIX-SCA-012
+CVE-2022-42352,OT,Generic,Engineering workstation,v3.8;v4.4;v4.8,7.8,0.1536,False,True,FIX-ENG-012
+CVE-2021-29394,OT,Kuroda Robotics,Robot controller,v3.0;v3.5;v4.8,7.4,0.0043,False,False,FIX-ROB-013
+CVE-2021-38431,OT,Norland Controls,Historian,v4.3;v4.4;v4.7,7.2,0.0012,False,False,FIX-HIS-013
+CVE-2020-46556,OT,Sigma Automation,PLC,v2.4;v2.8;v3.3,7.4,0.565,True,True,FIX-PLC-013
+CVE-2023-33546,OT,Sigma Automation,HMI,v2.1;v2.3;v4.2,4.3,0.0755,False,True,FIX-HMI-013
+CVE-2022-22331,OT,Norland Controls,SCADA server,v2.8;v4.1;v4.8,5.9,0.0359,False,True,FIX-SCA-014
+CVE-2021-36373,OT,Generic,Engineering workstation,v2.0;v2.4;v2.7,5.6,0.0006,False,False,FIX-ENG-014
+CVE-2020-22075,OT,Kuroda Robotics,Robot controller,v3.1;v4.2;v4.8,6.3,0.0079,False,True,FIX-ROB-014
+CVE-2020-13431,OT,Norland Controls,Historian,v4.3;v4.7,5.9,0.0156,False,True,FIX-HIS-014
+CVE-2019-19300,OT,Sigma Automation,PLC,v3.0;v3.1;v3.3,3.0,0.1291,False,True,FIX-PLC-015
+CVE-2021-28521,OT,Sigma Automation,HMI,v2.2;v3.7;v4.0,5.8,0.0092,False,False,FIX-HMI-015
+CVE-2021-19618,OT,Norland Controls,SCADA server,v3.2;v3.6;v4.0,6.8,0.0529,False,False,FIX-SCA-015
+CVE-2025-46907,OT,Generic,Engineering workstation,v2.1;v3.4;v4.4,5.2,0.0345,False,True,FIX-ENG-015
+CVE-2020-29107,OT,Kuroda Robotics,Robot controller,v2.1;v4.1;v4.4,7.2,0.0005,False,False,FIX-ROB-016
+CVE-2020-44449,OT,Norland Controls,Historian,v2.1;v2.6;v4.7,7.9,0.01,False,False,FIX-HIS-016
+CVE-2025-23823,OT,Sigma Automation,PLC,v3.4;v3.6;v4.8,6.0,0.0418,False,True,FIX-PLC-016
+CVE-2021-31943,OT,Sigma Automation,HMI,v2.0;v2.2;v4.7,8.2,0.0118,False,True,FIX-HMI-016
+CVE-2024-46843,OT,Norland Controls,SCADA server,v2.6;v3.0;v4.1,5.1,0.0021,False,True,FIX-SCA-017
+CVE-2026-25796,OT,Generic,Engineering workstation,v2.4;v3.4;v3.5,6.7,0.2312,False,True,FIX-ENG-017
+CVE-2022-48318,IT,various,VPN gateway OS,,6.7,0.0396,False,True,FIX-VPN-017
+CVE-2026-44467,IT,various,RHEL 8,,8.3,0.0494,False,True,FIX-RHE-017
+CVE-2019-26654,IT,various,Windows Server 2019,,7.9,0.0166,False,True,FIX-WIN-018
+CVE-2021-28653,IT,various,Windows Server 2022,,8.6,0.0013,False,True,FIX-WIN-018
+CVE-2026-21729,IT,various,RHEL 8,,6.5,0.0139,False,False,FIX-RHE-018
+CVE-2020-13411,IT,various,Ubuntu 22.04,,5.9,0.0037,False,True,FIX-UBU-018
+CVE-2025-11171,IT,various,Windows 11,,3.9,0.038,False,True,FIX-WIN-019
+CVE-2019-37216,IT,various,Windows 10,,5.7,0.0077,False,True,FIX-WIN-019
+CVE-2024-36042,IT,various,VPN gateway OS,,6.6,0.0206,False,True,FIX-VPN-019
+CVE-2023-47145,IT,various,RHEL 8,,4.8,0.0339,False,True,FIX-RHE-019
+CVE-2024-33812,IT,various,Windows Server 2019,,6.3,0.229,False,True,FIX-WIN-020
+CVE-2022-21587,IT,various,Windows Server 2022,,7.4,0.2367,False,True,FIX-WIN-020
+CVE-2021-39057,IT,various,RHEL 8,,5.7,0.001,False,True,FIX-RHE-020
+CVE-2024-33665,IT,various,Ubuntu 22.04,,4.9,0.0686,False,True,FIX-UBU-020
+CVE-2022-46447,IT,various,Windows 11,,5.9,0.018,False,True,FIX-WIN-021
+CVE-2024-33556,IT,various,Windows 10,,5.4,0.001,False,True,FIX-WIN-021
+CVE-2023-42325,IT,various,VPN gateway OS,,7.6,0.0012,False,True,FIX-VPN-021
+CVE-2024-18303,IT,various,RHEL 8,,6.9,0.0005,False,True,FIX-RHE-021
+CVE-2026-23944,IT,various,Windows Server 2019,,5.1,0.0789,False,True,FIX-WIN-022
+CVE-2026-36028,IT,various,Windows Server 2022,,5.8,0.0215,False,True,FIX-WIN-022
+CVE-2019-12127,IT,various,RHEL 8,,6.5,0.5036,True,True,FIX-RHE-022
+CVE-2021-48374,IT,various,Ubuntu 22.04,,6.1,0.0005,False,True,FIX-UBU-022
+CVE-2021-11038,IT,various,Windows 11,,5.9,0.0018,False,True,FIX-WIN-023
+CVE-2021-26980,IT,various,Windows 10,,6.8,0.5232,True,True,FIX-WIN-023
+CVE-2024-34473,IT,various,VPN gateway OS,,5.3,0.0077,False,True,FIX-VPN-023
+CVE-2022-28809,IT,various,RHEL 8,,8.1,0.0234,False,True,FIX-RHE-023
+CVE-2024-49004,IT,various,Windows Server 2019,,6.0,0.0113,False,True,FIX-WIN-024
+CVE-2024-41143,IT,various,Windows Server 2022,,7.9,0.0005,False,True,FIX-WIN-024
+CVE-2020-40053,IT,various,RHEL 8,,6.0,0.0232,False,True,FIX-RHE-024
+CVE-2025-18715,IT,various,Ubuntu 22.04,,4.7,0.0026,False,True,FIX-UBU-024
+CVE-2020-28885,IT,various,Windows 11,,4.9,0.1044,False,False,FIX-WIN-025
+CVE-2020-22593,IT,various,Windows 10,,6.4,0.0157,False,True,FIX-WIN-025
+CVE-2022-36996,IT,various,VPN gateway OS,,8.6,0.0429,False,True,FIX-VPN-025
+CVE-2022-45820,IT,various,RHEL 8,,8.0,0.0057,False,True,FIX-RHE-025
+CVE-2021-44636,IT,various,Windows Server 2019,,7.3,0.0313,False,False,FIX-WIN-026
+CVE-2025-16988,IT,various,Windows Server 2022,,6.9,0.0698,False,True,FIX-WIN-026
+CVE-2026-19647,IT,various,RHEL 8,,6.5,0.5401,True,True,FIX-RHE-026
+CVE-2025-31656,IT,various,Ubuntu 22.04,,8.3,0.0373,False,True,FIX-UBU-026
+CVE-2023-19799,IT,various,Windows 11,,8.8,0.0019,False,True,FIX-WIN-027
+CVE-2021-44797,IT,various,Windows 10,,5.7,0.0014,False,True,FIX-WIN-027
+CVE-2025-45027,IT,various,VPN gateway OS,,5.1,0.0005,False,True,FIX-VPN-027
+CVE-2024-25409,IT,various,RHEL 8,,5.6,0.0044,False,True,FIX-RHE-027
+CVE-2021-48494,IT,various,Windows Server 2019,,6.9,0.0102,False,True,FIX-WIN-028
+CVE-2021-34426,IT,various,Windows Server 2022,,6.8,0.0066,False,True,FIX-WIN-028
+CVE-2026-17145,IT,various,RHEL 8,,6.1,0.0221,False,True,FIX-RHE-028
+CVE-2019-44069,IT,various,Ubuntu 22.04,,5.8,0.0988,False,True,FIX-UBU-028
+CVE-2025-33906,IT,various,Windows 11,,5.4,0.0235,False,True,FIX-WIN-029
+CVE-2024-46721,IT,various,Windows 10,,5.2,0.0224,False,True,FIX-WIN-029
+CVE-2021-13853,IT,various,VPN gateway OS,,8.8,0.0453,False,True,FIX-VPN-029
+CVE-2022-22682,IT,various,RHEL 8,,6.0,0.0455,False,True,FIX-RHE-029
+CVE-2020-49487,IT,various,Windows Server 2019,,7.3,0.0005,False,True,FIX-WIN-030
+CVE-2025-13990,IT,various,Windows Server 2022,,5.3,0.0287,False,True,FIX-WIN-030
+CVE-2022-45848,IT,various,RHEL 8,,4.6,0.0731,False,True,FIX-RHE-030
+CVE-2022-44909,IT,various,Ubuntu 22.04,,6.9,0.0351,False,True,FIX-UBU-030
+CVE-2019-12757,IT,various,Windows 11,,3.3,0.2128,False,True,FIX-WIN-031
+CVE-2026-19902,IT,various,Windows 10,,6.2,0.0285,False,True,FIX-WIN-031
+CVE-2019-22183,IT,various,VPN gateway OS,,6.2,0.0007,False,True,FIX-VPN-031
+CVE-2025-40834,IT,various,RHEL 8,,6.4,0.0114,False,True,FIX-RHE-031
+CVE-2026-23678,IT,various,Windows Server 2019,,7.5,0.0797,False,True,FIX-WIN-032
+CVE-2020-39100,IT,various,Windows Server 2022,,8.8,0.0717,False,True,FIX-WIN-032
+CVE-2024-46183,IT,various,RHEL 8,,8.0,0.6098,True,True,FIX-RHE-032
+CVE-2024-34352,IT,various,Ubuntu 22.04,,5.2,0.0547,False,False,FIX-UBU-032
+CVE-2022-25088,IT,various,Windows 11,,7.5,0.0054,False,True,FIX-WIN-033
+CVE-2024-38911,IT,various,Windows 10,,7.0,0.0427,False,True,FIX-WIN-033
+CVE-2020-34117,IT,various,VPN gateway OS,,9.4,0.5506,True,True,FIX-VPN-033
+CVE-2021-49245,IT,various,RHEL 8,,8.9,0.0366,False,True,FIX-RHE-033
+CVE-2022-45110,IT,various,Windows Server 2019,,3.2,0.0303,False,True,FIX-WIN-034
+CVE-2022-49803,IT,various,Windows Server 2022,,6.5,0.3205,False,False,FIX-WIN-034
+CVE-2025-40545,IT,various,RHEL 8,,7.2,0.0041,False,True,FIX-RHE-034
+CVE-2024-40157,IT,various,Ubuntu 22.04,,6.7,0.5062,True,True,FIX-UBU-034
+CVE-2024-13384,IT,various,Windows 11,,4.8,0.0041,False,True,FIX-WIN-035
+CVE-2019-17963,IT,various,Windows 10,,5.9,0.0072,False,True,FIX-WIN-035
+CVE-2023-23256,IT,various,VPN gateway OS,,6.0,0.0148,False,True,FIX-VPN-035
+CVE-2020-37667,IT,various,RHEL 8,,6.5,0.1827,False,True,FIX-RHE-035
+CVE-2020-15246,IT,various,Windows Server 2019,,5.6,0.2155,False,True,FIX-WIN-036
+CVE-2020-21206,IT,various,Windows Server 2022,,2.7,0.0008,False,True,FIX-WIN-036
+CVE-2020-48921,IT,various,RHEL 8,,5.3,0.0247,False,True,FIX-RHE-036
+CVE-2019-12931,IT,various,Ubuntu 22.04,,7.9,0.0529,False,True,FIX-UBU-036
+CVE-2026-39538,IT,various,Windows 11,,6.8,0.2036,False,True,FIX-WIN-037
+CVE-2022-20088,IT,various,Windows 10,,4.7,0.0157,False,False,FIX-WIN-037
+CVE-2022-30787,IT,various,VPN gateway OS,,9.1,0.0047,False,True,FIX-VPN-037
+CVE-2023-38580,IT,various,RHEL 8,,7.6,0.0232,False,True,FIX-RHE-037
+CVE-2021-31695,IT,various,Windows Server 2019,,7.0,0.0709,False,False,FIX-WIN-038
+CVE-2023-25541,IT,various,Windows Server 2022,,5.2,0.0134,False,True,FIX-WIN-038
+CVE-2021-26177,IT,various,RHEL 8,,7.9,0.1019,False,True,FIX-RHE-038
+CVE-2020-21028,IT,various,Ubuntu 22.04,,7.0,0.0316,False,True,FIX-UBU-038
+CVE-2025-25025,IT,various,Windows 11,,8.0,0.0196,False,True,FIX-WIN-039
+CVE-2023-26096,IT,various,Windows 10,,7.3,0.0688,False,True,FIX-WIN-039
+CVE-2023-46721,IT,various,VPN gateway OS,,7.8,0.0179,False,True,FIX-VPN-039
+CVE-2019-10004,IT,various,RHEL 8,,7.3,0.0005,False,True,FIX-RHE-039
+CVE-2025-18476,IT,various,Windows Server 2019,,6.5,0.0541,False,True,FIX-WIN-040
+CVE-2026-29816,IT,various,Windows Server 2022,,6.3,0.0013,False,True,FIX-WIN-040
+CVE-2020-26544,IT,various,RHEL 8,,8.2,0.2378,False,True,FIX-RHE-040
+CVE-2025-47913,IT,various,Ubuntu 22.04,,8.9,0.3054,False,True,FIX-UBU-040
+CVE-2025-18968,IT,various,Windows 11,,5.9,0.1976,False,True,FIX-WIN-041
+CVE-2024-20780,IT,various,Windows 10,,7.2,0.0282,False,True,FIX-WIN-041
+CVE-2023-12035,IT,various,VPN gateway OS,,5.7,0.0392,False,True,FIX-VPN-041
+CVE-2019-43220,IT,various,RHEL 8,,5.2,0.0321,False,True,FIX-RHE-041
+CVE-2023-34988,IT,various,Windows Server 2019,,8.8,0.5126,True,True,FIX-WIN-042
+CVE-2021-41523,IT,various,Windows Server 2022,,5.9,0.0263,False,True,FIX-WIN-042
+CVE-2019-18295,IT,various,RHEL 8,,6.1,0.0206,False,True,FIX-RHE-042
+CVE-2022-35870,IT,various,Ubuntu 22.04,,6.6,0.025,False,True,FIX-UBU-042
+CVE-2022-14938,IT,various,Windows 11,,4.1,0.1065,False,True,FIX-WIN-043
+CVE-2026-19015,IT,various,Windows 10,,7.5,0.0005,False,True,FIX-WIN-043
+CVE-2023-24577,IT,various,VPN gateway OS,,2.1,0.0005,False,True,FIX-VPN-043
+CVE-2024-10834,IT,various,RHEL 8,,5.0,0.0159,False,False,FIX-RHE-043
+CVE-2021-17908,IT,various,Windows Server 2019,,8.9,0.5065,True,True,FIX-WIN-044
+CVE-2025-49793,IT,various,Windows Server 2022,,8.2,0.0089,False,True,FIX-WIN-044
+CVE-2024-31990,IT,various,RHEL 8,,9.1,0.0146,False,True,FIX-RHE-044
+CVE-2021-29365,IT,various,Ubuntu 22.04,,7.4,0.0005,False,True,FIX-UBU-044
+CVE-2025-32661,IT,various,Windows 11,,5.8,0.0053,False,True,FIX-WIN-045
+CVE-2026-31893,IT,various,Windows 10,,6.6,0.0305,False,True,FIX-WIN-045
+CVE-2020-17959,IT,various,VPN gateway OS,,8.8,0.5039,True,True,FIX-VPN-045
+CVE-2022-24140,IT,various,RHEL 8,,7.2,0.0493,False,False,FIX-RHE-045
+CVE-2021-17068,IT,various,Windows Server 2019,,5.4,0.0152,False,True,FIX-WIN-046
+CVE-2022-36048,IT,various,Windows Server 2022,,6.1,0.0009,False,True,FIX-WIN-046
+CVE-2026-34730,IT,various,RHEL 8,,5.9,0.0355,False,True,FIX-RHE-046
+CVE-2020-44130,IT,various,Ubuntu 22.04,,7.6,0.0198,False,True,FIX-UBU-046
+CVE-2026-45659,IT,various,Windows 11,,5.2,0.1895,False,True,FIX-WIN-047
+CVE-2019-33369,IT,various,Windows 10,,4.7,0.05,False,True,FIX-WIN-047
+CVE-2025-43524,IT,various,VPN gateway OS,,6.4,0.0005,False,True,FIX-VPN-047
+CVE-2023-41854,IT,various,RHEL 8,,7.3,0.0446,False,False,FIX-RHE-047
+CVE-2019-47227,IT,various,Windows Server 2019,,9.1,0.0205,False,True,FIX-WIN-048
+CVE-2020-10206,IT,various,Windows Server 2022,,7.0,0.521,True,True,FIX-WIN-048
+CVE-2023-47478,IT,various,RHEL 8,,7.6,0.0449,False,True,FIX-RHE-048
+CVE-2023-11478,IT,various,Ubuntu 22.04,,6.3,0.0105,False,True,FIX-UBU-048
+CVE-2020-27384,IT,various,Windows 11,,4.0,0.0005,False,True,FIX-WIN-049
+CVE-2019-20979,IT,various,Windows 10,,9.6,0.0087,False,True,FIX-WIN-049
+CVE-2026-37768,IT,various,VPN gateway OS,,6.3,0.595,True,True,FIX-VPN-049
+CVE-2021-44320,IT,various,RHEL 8,,6.6,0.603,True,True,FIX-RHE-049
+CVE-2021-45296,IT,various,Windows Server 2019,,9.0,0.0014,False,True,FIX-WIN-050
+CVE-2021-42644,IT,various,Windows Server 2022,,7.1,0.5009,True,True,FIX-WIN-050
+CVE-2024-41382,IT,various,RHEL 8,,8.4,0.0816,False,True,FIX-RHE-050
+CVE-2024-45627,IT,various,Ubuntu 22.04,,7.1,0.0143,False,True,FIX-UBU-050
+CVE-2026-40822,IT,various,Windows 11,,5.1,0.0005,False,False,FIX-WIN-051
+CVE-2026-15363,IT,various,Windows 10,,6.8,0.5625,True,True,FIX-WIN-051
+CVE-2023-25427,IT,various,VPN gateway OS,,7.1,0.5772,True,False,FIX-VPN-051
+CVE-2019-48332,IT,various,RHEL 8,,6.7,0.0947,False,True,FIX-RHE-051
+CVE-2026-25896,IT,various,Windows Server 2019,,5.3,0.0067,False,True,FIX-WIN-052
+CVE-2022-38836,IT,various,Windows Server 2022,,7.8,0.0592,False,True,FIX-WIN-052
+CVE-2021-21912,IT,various,RHEL 8,,7.2,0.0165,False,True,FIX-RHE-052
+CVE-2021-27119,IT,various,Ubuntu 22.04,,6.5,0.0034,False,False,FIX-UBU-052
+CVE-2022-12202,IT,various,Windows 11,,7.3,0.0006,False,True,FIX-WIN-053
+CVE-2023-34164,IT,various,Windows 10,,3.4,0.0005,False,True,FIX-WIN-053
+CVE-2022-46622,IT,various,VPN gateway OS,,6.7,0.5058,True,True,FIX-VPN-053
+CVE-2019-46262,IT,various,RHEL 8,,4.1,0.2837,False,False,FIX-RHE-053
+CVE-2021-16711,IT,various,Windows Server 2019,,7.6,0.0018,False,True,FIX-WIN-054
+CVE-2019-37766,IT,various,Windows Server 2022,,4.3,0.0457,False,True,FIX-WIN-054
+CVE-2022-44295,IT,various,RHEL 8,,6.2,0.0006,False,True,FIX-RHE-054
+CVE-2021-15725,IT,various,Ubuntu 22.04,,6.6,0.0065,False,False,FIX-UBU-054
+CVE-2026-42108,IT,various,Windows 11,,5.7,0.1785,False,True,FIX-WIN-055
+CVE-2020-29035,IT,various,Windows 10,,8.4,0.5002,True,True,FIX-WIN-055
+CVE-2026-29780,IT,various,VPN gateway OS,,4.3,0.0008,False,True,FIX-VPN-055
+CVE-2026-46735,IT,various,RHEL 8,,4.6,0.0249,False,True,FIX-RHE-055
+CVE-2020-47483,IT,various,Windows Server 2019,,6.3,0.0465,False,True,FIX-WIN-056
+CVE-2024-20810,IT,various,Windows Server 2022,,6.6,0.1082,False,True,FIX-WIN-056
+CVE-2026-45661,IT,various,RHEL 8,,4.2,0.0686,False,True,FIX-RHE-056
+CVE-2021-12459,IT,various,Ubuntu 22.04,,4.1,0.0047,False,True,FIX-UBU-056
+CVE-2024-16884,IT,various,Windows 11,,6.0,0.1904,False,True,FIX-WIN-057
+CVE-2019-18971,IT,various,Windows 10,,7.8,0.0016,False,True,FIX-WIN-057
+CVE-2021-46455,IT,various,VPN gateway OS,,8.8,0.1235,False,True,FIX-VPN-057
+CVE-2022-34001,IT,various,RHEL 8,,6.6,0.0302,False,True,FIX-RHE-057
+CVE-2023-25928,IT,various,Windows Server 2019,,8.4,0.0666,False,True,FIX-WIN-058
+CVE-2019-44355,IT,various,Windows Server 2022,,8.7,0.0039,False,True,FIX-WIN-058
+CVE-2026-21686,IT,various,RHEL 8,,6.1,0.0028,False,True,FIX-RHE-058
+CVE-2022-12741,IT,various,Ubuntu 22.04,,7.9,0.5696,True,True,FIX-UBU-058
+CVE-2026-21294,IT,various,Windows 11,,4.7,0.0666,False,False,FIX-WIN-059
+CVE-2022-37267,IT,various,Windows 10,,6.0,0.0005,False,True,FIX-WIN-059
+CVE-2026-33252,IT,various,VPN gateway OS,,5.2,0.1148,False,True,FIX-VPN-059
+CVE-2026-24225,IT,various,RHEL 8,,3.9,0.0066,False,True,FIX-RHE-059
+CVE-2022-25362,IT,various,Windows Server 2019,,7.6,0.5169,False,True,FIX-WIN-060
+CVE-2022-18814,IT,various,Windows Server 2022,,6.1,0.0597,False,True,FIX-WIN-060
+CVE-2022-43715,IT,various,RHEL 8,,6.6,0.0065,False,False,FIX-RHE-060
+CVE-2025-23127,IT,various,Ubuntu 22.04,,6.8,0.084,False,True,FIX-UBU-060
+CVE-2024-15948,IT,various,Windows 11,,8.2,0.0067,False,True,FIX-WIN-061
+CVE-2022-20059,IT,various,Windows 10,,6.8,0.0528,False,True,FIX-WIN-061
+CVE-2019-45723,IT,various,VPN gateway OS,,6.9,0.0021,False,True,FIX-VPN-061
+CVE-2025-18325,IT,various,RHEL 8,,6.6,0.0005,False,True,FIX-RHE-061
+CVE-2024-28658,IT,various,Windows Server 2019,,6.8,0.1266,False,True,FIX-WIN-062
+CVE-2025-15041,IT,various,Windows Server 2022,,6.4,0.623,True,True,FIX-WIN-062
+CVE-2025-25256,IT,various,RHEL 8,,6.6,0.2081,False,True,FIX-RHE-062
+CVE-2021-43554,IT,various,Ubuntu 22.04,,4.3,0.0006,False,False,FIX-UBU-062
+CVE-2025-29743,IT,various,Windows 11,,4.9,0.0684,False,True,FIX-WIN-063
+CVE-2019-37991,IT,various,Windows 10,,5.0,0.0338,False,True,FIX-WIN-063
+CVE-2022-18615,IT,various,VPN gateway OS,,4.3,0.0831,False,False,FIX-VPN-063
+CVE-2024-20886,IT,various,RHEL 8,,6.9,0.5092,True,False,FIX-RHE-063
+CVE-2023-28330,IT,various,Windows Server 2019,,7.0,0.0628,False,True,FIX-WIN-064
+CVE-2022-19474,IT,various,Windows Server 2022,,7.0,0.0051,False,True,FIX-WIN-064
+CVE-2022-43143,IT,various,RHEL 8,,8.5,0.0445,False,True,FIX-RHE-064
+CVE-2026-45236,IT,various,Ubuntu 22.04,,3.5,0.0005,False,True,FIX-UBU-064
+CVE-2025-12168,IT,various,Windows 11,,7.5,0.0043,False,True,FIX-WIN-065
+CVE-2026-33354,IT,various,Windows 10,,6.2,0.2921,False,True,FIX-WIN-065
+CVE-2019-24381,IT,various,VPN gateway OS,,7.5,0.0712,False,True,FIX-VPN-065
+CVE-2019-32587,IT,various,RHEL 8,,3.6,0.0171,False,False,FIX-RHE-065
+CVE-2024-35992,IT,various,Windows Server 2019,,4.9,0.0289,False,True,FIX-WIN-066
+CVE-2020-39995,IT,various,Windows Server 2022,,7.9,0.084,False,True,FIX-WIN-066
+CVE-2022-25601,IT,various,RHEL 8,,4.2,0.0051,False,True,FIX-RHE-066
+CVE-2022-11582,IT,various,Ubuntu 22.04,,6.0,0.0072,False,False,FIX-UBU-066
+CVE-2021-39848,IT,various,Windows 11,,7.2,0.013,False,True,FIX-WIN-067
+CVE-2026-10146,IT,various,Windows 10,,7.0,0.0017,False,True,FIX-WIN-067
+CVE-2019-24922,IT,various,VPN gateway OS,,7.2,0.0863,False,True,FIX-VPN-067
+CVE-2025-32623,IT,various,RHEL 8,,6.2,0.0024,False,True,FIX-RHE-067
+CVE-2026-36481,IT,various,Windows Server 2019,,6.5,0.2216,False,True,FIX-WIN-068
+CVE-2024-37017,IT,various,Windows Server 2022,,7.7,0.0037,False,True,FIX-WIN-068
+CVE-2020-15438,IT,various,RHEL 8,,6.4,0.1418,False,True,FIX-RHE-068
+CVE-2023-21608,IT,various,Ubuntu 22.04,,5.2,0.0006,False,True,FIX-UBU-068
+CVE-2025-28250,IT,various,Windows 11,,8.7,0.8239,True,True,FIX-WIN-069
+CVE-2026-27718,IT,various,Windows 10,,7.9,0.0628,False,True,FIX-WIN-069
+CVE-2019-33816,IT,various,VPN gateway OS,,7.9,0.0008,False,False,FIX-VPN-069
+CVE-2019-24441,IT,various,RHEL 8,,2.8,0.0011,False,True,FIX-RHE-069
+CVE-2020-15593,IT,various,Windows Server 2019,,4.8,0.0252,False,True,FIX-WIN-070
+CVE-2021-33003,IT,various,Windows Server 2022,,6.1,0.2019,False,True,FIX-WIN-070
+CVE-2021-20744,IT,various,RHEL 8,,6.2,0.0064,False,True,FIX-RHE-070
+CVE-2020-19303,IT,various,Ubuntu 22.04,,7.7,0.0677,False,True,FIX-UBU-070
+CVE-2022-49789,IT,various,Windows 11,,7.4,0.0596,False,True,FIX-WIN-071
+CVE-2021-47562,IT,various,Windows 10,,7.6,0.0014,False,True,FIX-WIN-071
+CVE-2023-44625,IT,various,VPN gateway OS,,3.8,0.0005,False,True,FIX-VPN-071
+CVE-2019-32013,IT,various,RHEL 8,,6.6,0.0011,False,True,FIX-RHE-071
+CVE-2023-31033,IT,various,Windows Server 2019,,4.5,0.0199,False,True,FIX-WIN-072
+CVE-2021-30279,IT,various,Windows Server 2022,,7.5,0.0688,False,True,FIX-WIN-072
+CVE-2019-16450,IT,various,RHEL 8,,7.3,0.0482,False,True,FIX-RHE-072
+CVE-2025-28640,IT,various,Ubuntu 22.04,,7.6,0.0298,False,True,FIX-UBU-072
+CVE-2021-46182,IT,various,Windows 11,,5.3,0.003,False,True,FIX-WIN-073
+CVE-2021-48611,IT,various,Windows 10,,9.8,0.6331,True,True,FIX-WIN-073
+CVE-2025-13119,IT,various,VPN gateway OS,,7.4,0.229,False,True,FIX-VPN-073
+CVE-2023-32425,IT,various,RHEL 8,,7.2,0.2007,False,True,FIX-RHE-073
+CVE-2019-45230,IT,various,Windows Server 2019,,6.6,0.0403,False,True,FIX-WIN-074
+CVE-2022-46471,IT,various,Windows Server 2022,,8.2,0.0082,False,True,FIX-WIN-074
+CVE-2026-19315,IT,various,RHEL 8,,4.6,0.0247,False,True,FIX-RHE-074
+CVE-2023-38284,IT,various,Ubuntu 22.04,,7.8,0.0005,False,True,FIX-UBU-074
+CVE-2023-24486,IT,various,Windows 11,,4.9,0.0578,False,True,FIX-WIN-075
+CVE-2026-27585,IT,various,Windows 10,,4.3,0.0469,False,True,FIX-WIN-075
+CVE-2021-20027,IT,various,VPN gateway OS,,7.9,0.0141,False,True,FIX-VPN-075
+CVE-2021-33633,IT,various,RHEL 8,,5.5,0.0423,False,True,FIX-RHE-075
+CVE-2020-10396,IT,various,Windows Server 2019,,8.2,0.0125,False,True,FIX-WIN-076
+CVE-2019-30776,IT,various,Windows Server 2022,,6.0,0.0005,False,True,FIX-WIN-076
+CVE-2026-35240,IT,various,RHEL 8,,6.4,0.1197,False,True,FIX-RHE-076
+CVE-2022-40272,IT,various,Ubuntu 22.04,,6.7,0.2399,False,False,FIX-UBU-076
+CVE-2022-42057,IT,various,Windows 11,,5.6,0.0019,False,True,FIX-WIN-077
+CVE-2022-21744,IT,various,Windows 10,,7.5,0.0005,False,True,FIX-WIN-077
+CVE-2021-31920,IT,various,VPN gateway OS,,4.6,0.1634,False,True,FIX-VPN-077
+CVE-2019-30425,IT,various,RHEL 8,,5.4,0.0005,False,True,FIX-RHE-077
+CVE-2023-24864,IT,various,Windows Server 2019,,8.2,0.1551,False,True,FIX-WIN-078
+CVE-2022-42951,IT,various,Windows Server 2022,,7.3,0.0501,False,True,FIX-WIN-078
+CVE-2021-48091,IT,various,RHEL 8,,6.3,0.5,True,False,FIX-RHE-078
+CVE-2022-38851,IT,various,Ubuntu 22.04,,7.9,0.8043,True,True,FIX-UBU-078
+CVE-2022-34833,IT,various,Windows 11,,4.6,0.1177,False,True,FIX-WIN-079
+CVE-2023-46703,IT,various,Windows 10,,4.4,0.1243,False,True,FIX-WIN-079
+CVE-2026-24588,IT,various,VPN gateway OS,,6.3,0.1388,False,True,FIX-VPN-079
+CVE-2024-30195,IT,various,RHEL 8,,5.0,0.5848,True,False,FIX-RHE-079
+CVE-2022-33805,IT,various,Windows Server 2019,,4.8,0.0212,False,True,FIX-WIN-080
+CVE-2022-37884,IT,various,Windows Server 2022,,5.1,0.0007,False,True,FIX-WIN-080
+CVE-2019-39439,IT,various,RHEL 8,,6.1,0.4409,False,True,FIX-RHE-080
+CVE-2020-34287,IT,various,Ubuntu 22.04,,7.0,0.0005,False,True,FIX-UBU-080
+CVE-2023-23957,IT,various,Windows 11,,6.4,0.1435,False,True,FIX-WIN-081
+CVE-2025-13755,IT,various,Windows 10,,6.6,0.0037,False,True,FIX-WIN-081
+CVE-2024-11762,IT,various,VPN gateway OS,,4.1,0.007,False,True,FIX-VPN-081
+CVE-2021-28798,IT,various,RHEL 8,,4.3,0.1027,False,False,FIX-RHE-081
+CVE-2025-35046,IT,various,Windows Server 2019,,4.9,0.0184,False,True,FIX-WIN-082
+CVE-2026-21577,IT,various,Windows Server 2022,,5.0,0.048,False,True,FIX-WIN-082
+CVE-2025-45911,IT,various,RHEL 8,,5.6,0.0005,False,True,FIX-RHE-082
+CVE-2022-45472,IT,various,Ubuntu 22.04,,4.9,0.2545,False,True,FIX-UBU-082
+CVE-2020-20312,IT,various,Windows 11,,10.0,0.0337,False,True,FIX-WIN-083
+CVE-2019-19620,IT,various,Windows 10,,5.6,0.0881,False,True,FIX-WIN-083
+CVE-2026-41100,IT,various,VPN gateway OS,,3.4,0.0031,False,True,FIX-VPN-083
+CVE-2021-34730,IT,various,RHEL 8,,7.1,0.1186,False,False,FIX-RHE-083
+CVE-2023-41147,IT,various,Windows Server 2019,,5.9,0.0288,False,True,FIX-WIN-084
+CVE-2023-14708,IT,various,Windows Server 2022,,5.6,0.1813,False,False,FIX-WIN-084
+CVE-2021-33795,IT,various,RHEL 8,,6.0,0.0122,False,True,FIX-RHE-084
+CVE-2019-42983,IT,various,Ubuntu 22.04,,6.7,0.0008,False,True,FIX-UBU-084
+CVE-2019-46118,IT,various,Windows 11,,8.0,0.124,False,True,FIX-WIN-085
+CVE-2025-45691,IT,various,Windows 10,,8.9,0.2233,False,True,FIX-WIN-085
+CVE-2022-19253,IT,various,VPN gateway OS,,7.9,0.2865,False,False,FIX-VPN-085
+CVE-2021-47644,IT,various,RHEL 8,,5.0,0.0044,False,True,FIX-RHE-085
+CVE-2022-48586,IT,various,Windows Server 2019,,7.1,0.0008,False,True,FIX-WIN-086
+CVE-2021-22629,IT,various,Windows Server 2022,,6.9,0.0038,False,True,FIX-WIN-086
+CVE-2026-25668,IT,various,RHEL 8,,7.3,0.0102,False,True,FIX-RHE-086
+CVE-2024-22832,IT,various,Ubuntu 22.04,,5.6,0.0007,False,False,FIX-UBU-086
+CVE-2025-24732,IT,various,Windows 11,,7.4,0.0502,False,True,FIX-WIN-087
+CVE-2026-11304,IT,various,Windows 10,,7.7,0.0417,False,True,FIX-WIN-087
+CVE-2020-33496,IT,various,VPN gateway OS,,6.0,0.013,False,True,FIX-VPN-087
+CVE-2025-47363,IT,various,RHEL 8,,5.3,0.1032,False,False,FIX-RHE-087
+CVE-2026-49033,IT,various,Windows Server 2019,,6.6,0.3442,False,True,FIX-WIN-088
+CVE-2022-16694,IT,various,Windows Server 2022,,5.7,0.0075,False,True,FIX-WIN-088
+CVE-2021-29947,IT,various,RHEL 8,,9.8,0.0981,False,True,FIX-RHE-088
+CVE-2026-20619,IT,various,Ubuntu 22.04,,6.3,0.5908,True,True,FIX-UBU-088
+CVE-2019-26676,IT,various,Windows 11,,10.0,0.0162,False,True,FIX-WIN-089
+CVE-2021-43906,IT,various,Windows 10,,8.2,0.0388,False,True,FIX-WIN-089
+CVE-2024-38626,IT,various,VPN gateway OS,,7.9,0.0019,False,True,FIX-VPN-089
+CVE-2019-16329,IT,various,RHEL 8,,7.5,0.0017,False,True,FIX-RHE-089
+CVE-2026-46063,IT,various,Windows Server 2019,,5.5,0.0005,False,False,FIX-WIN-090
+CVE-2021-28975,IT,various,Windows Server 2022,,7.3,0.2507,False,True,FIX-WIN-090
+CVE-2023-37120,IT,various,RHEL 8,,3.5,0.0005,False,True,FIX-RHE-090
+CVE-2024-11601,IT,various,Ubuntu 22.04,,8.6,0.0872,False,True,FIX-UBU-090
+CVE-2021-40601,IT,various,Windows 11,,3.9,0.0031,False,True,FIX-WIN-091
+CVE-2022-11826,IT,various,Windows 10,,5.4,0.0073,False,True,FIX-WIN-091
+CVE-2024-40964,IT,various,VPN gateway OS,,4.2,0.0233,False,True,FIX-VPN-091
+CVE-2020-15805,IT,various,RHEL 8,,2.9,0.0668,False,True,FIX-RHE-091
+CVE-2021-18227,IT,various,Windows Server 2019,,8.1,0.5207,True,True,FIX-WIN-092
+CVE-2021-30430,IT,various,Windows Server 2022,,8.5,0.0468,False,True,FIX-WIN-092
+CVE-2025-25537,IT,various,RHEL 8,,7.8,0.5078,True,False,FIX-RHE-092
+CVE-2024-38177,IT,various,Ubuntu 22.04,,6.4,0.5135,True,True,FIX-UBU-092
+CVE-2023-34917,IT,various,Windows 11,,6.1,0.0979,False,False,FIX-WIN-093
+CVE-2020-28803,IT,various,Windows 10,,7.4,0.2464,False,True,FIX-WIN-093
+CVE-2021-19003,IT,various,VPN gateway OS,,3.7,0.0005,False,True,FIX-VPN-093
+CVE-2021-37195,IT,various,RHEL 8,,6.4,0.1769,False,True,FIX-RHE-093
+CVE-2019-27201,IT,various,Windows Server 2019,,5.4,0.2416,False,True,FIX-WIN-094
+CVE-2025-19726,IT,various,Windows Server 2022,,5.7,0.0343,False,True,FIX-WIN-094
+CVE-2025-33921,IT,various,RHEL 8,,5.3,0.0437,False,True,FIX-RHE-094
+CVE-2026-46120,IT,various,Ubuntu 22.04,,5.7,0.0082,False,True,FIX-UBU-094
+CVE-2023-49794,IT,various,Windows 10,,7.8,0.0005,False,True,FIX-WIN-095
+CVE-2019-23771,IT,various,VPN gateway OS,,5.4,0.0168,False,True,FIX-VPN-095
+CVE-2024-11074,IT,various,RHEL 8,,5.8,0.0759,False,True,FIX-RHE-095
+CVE-2025-37045,IT,various,Windows Server 2019,,7.1,0.664,True,True,FIX-WIN-095
+CVE-2023-27037,IT,various,Windows Server 2022,,8.3,0.0544,False,True,FIX-WIN-096
+CVE-2025-33788,IT,various,RHEL 8,,6.6,0.0005,False,True,FIX-RHE-096
+CVE-2022-15894,IT,various,Ubuntu 22.04,,7.2,0.0422,False,True,FIX-UBU-096
+CVE-2021-12104,IT,various,Windows 11,,4.2,0.0104,False,True,FIX-WIN-096
+CVE-2019-44054,IT,various,Windows 10,,6.0,0.3807,False,True,FIX-WIN-097
+CVE-2021-41532,IT,various,VPN gateway OS,,8.4,0.0058,False,True,FIX-VPN-097
+CVE-2019-21359,IT,various,RHEL 8,,6.6,0.0005,False,True,FIX-RHE-097
+CVE-2024-19093,IT,various,Windows Server 2019,,7.6,0.5323,True,True,FIX-WIN-097
+CVE-2023-32420,IT,various,Windows Server 2022,,4.7,0.1007,False,True,FIX-WIN-098
+CVE-2020-14502,IT,various,RHEL 8,,4.3,0.0039,False,True,FIX-RHE-098
+CVE-2020-39229,IT,various,Ubuntu 22.04,,3.8,0.0005,False,True,FIX-UBU-098
+CVE-2024-18209,IT,various,Windows 11,,7.9,0.0672,False,True,FIX-WIN-098
+CVE-2022-40516,IT,various,Windows 10,,6.9,0.0127,False,True,FIX-WIN-099
+CVE-2026-13687,IT,various,VPN gateway OS,,7.4,0.0005,False,True,FIX-VPN-099
+CVE-2026-21943,IT,various,RHEL 8,,7.1,0.0275,False,True,FIX-RHE-099
