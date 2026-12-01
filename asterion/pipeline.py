@@ -22,6 +22,8 @@ DATA_DIR = Path(__file__).resolve().parent.parent / "data"
 IMPACT = {1: 1.0, 2: 3.0, 3: 6.0, 4: 10.0}
 CRIT_CONFIDENCE = {"register": 1.0, "application register": 0.8, "network zone": 0.6,
                    "facility downtime cost": 0.5, "default (unrated)": 0.3}
+# Share of an OT action's risk removed by a compensating control when no shutdown falls in the plan period
+OT_COMPENSATING_SHARE = 0.5
 CONTROL_CREDIT = {"effective": 0.30, "partially effective": 0.15, "unknown": 0.0}
 
 
@@ -260,16 +262,19 @@ def plan(actions: pd.DataFrame, d: dict[str, pd.DataFrame], weeks: int = 4) -> p
     for r in actions.sort_values("risk_per_hour", ascending=False).itertuples():
         if left.get(r.skill, 0) >= r.effort_hours:
             left[r.skill] -= r.effort_hours
+            removed = r.risk_removed
             if r.asset_class == "OT" and pd.notna(r.next_shutdown) and \
                     r.next_shutdown <= TODAY + pd.Timedelta(weeks=weeks):
                 when = f"Shutdown {r.next_shutdown:%d %b}"
             elif r.asset_class == "OT":
+                # No shutdown in the plan period: a compensating control only removes part of the risk
                 when = "Compensating control now; patch at next shutdown"
+                removed = r.risk_removed * OT_COMPENSATING_SHARE
             else:
                 when = "Within plan period"
             rows.append(dict(action_id=r.action_id, action=r.action, skill=r.skill, effort_hours=r.effort_hours,
-                             risk_removed=r.risk_removed, when=when))
-    p = pd.DataFrame(rows)
+                             risk_removed=round(removed, 3), when=when))
+    p = pd.DataFrame(rows, columns=["action_id", "action", "skill", "effort_hours", "risk_removed", "when"])
     p.attrs["capacity"] = cap
     p.attrs["unused"] = left
     return p

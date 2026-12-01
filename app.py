@@ -6,6 +6,7 @@ import pandas as pd
 import streamlit as st
 
 from asterion import pipeline as P
+from asterion import scenarios as S
 
 st.set_page_config(page_title="Asterion risk prioritisation", layout="wide")
 
@@ -40,8 +41,9 @@ st.title("Asterion Industrial Group: what to fix first")
 st.caption(f"{m['open_findings']:,} open findings across {d['facilities'].shape[0]} facilities, "
            f"{len(assets):,} IT and OT assets. Data as of {P.TODAY:%d %b %Y}.")
 
-tab_ba, tab_actions, tab_fac, tab_board, tab_dq, tab_method = st.tabs(
-    ["Before / after", "Action plan", "Facility view", "Board measures", "Data quality", "Method"])
+tab_ba, tab_actions, tab_fac, tab_board, tab_invest, tab_dq, tab_method = st.tabs(
+    ["Before / after", "Action plan", "Facility view", "Board measures", "Investment what-if", "Data quality",
+     "Method"])
 
 # --------------------------------------------------------------------------- #
 with tab_ba:
@@ -138,6 +140,77 @@ with tab_board:
                           "share of risk removed": (curve.risk_removed.cumsum() / f.business_risk.sum()).values})
     st.markdown("**Risk removed per hour of effort.** The curve flattens: past a point, more effort buys little.")
     st.line_chart(curve.iloc[::5], x="cumulative effort (hours)", y="share of risk removed")
+
+# --------------------------------------------------------------------------- #
+@st.cache_data(show_spinner="Re-running the model for each option...")
+def _compare(selected, weeks, sites, a, w_tuple):
+    return S.compare(_data(), list(selected), weeks, a, sites=list(sites), w=P.Weights(*w_tuple))
+
+
+with tab_invest:
+    st.subheader("Investment what-if: what does each option buy?")
+    st.warning("**Illustrative only.** Costs, effects and loss figures are assumptions for discussion, "
+               "applied to synthetic data. Change them below.", icon="⚠️")
+    fac_ids = d["facilities"].facility_id.tolist()
+    fac_names = d["facilities"].set_index("facility_id").facility_name
+    selected = st.multiselect("Options to evaluate", list(S.OPTIONS), default=list(S.OPTIONS),
+                              format_func=S.OPTIONS.get)
+    sites = st.multiselect("Sites for OT segmentation", fac_ids, default=["FAC-MTY", "FAC-SUZ", "FAC-BHM"],
+                           format_func=lambda x: fac_names[x])
+    base_loss = d["incidents"].business_impact_gbp.sum() / 2
+    with st.expander("Assumptions (illustrative, editable)"):
+        c = st.columns(3)
+        a = S.Assumptions(
+            segmentation_cost_per_site_gbp=c[0].number_input("Segmentation cost per site £", 0, 5_000_000,
+                                                             350_000, 50_000),
+            contractor_day_rate_gbp=c[1].number_input("Contractor day rate £", 0, 3000, 850, 50),
+            contractor_hours_per_week=c[2].number_input("Contractor remediation hours/week", 0, 40, 30, 5),
+            inventory_tool_cost_gbp=c[0].number_input("Inventory tool cost £ (year 1)", 0, 2_000_000, 180_000,
+                                                      10_000),
+            inventory_rating_fill_rate=c[1].slider("Unrated assets that get a rating", 0.0, 1.0, 0.8, 0.05),
+            extra_window_hours=c[2].number_input("Extra OT window length (hours)", 1, 48, 8, 1),
+            annual_incident_loss_gbp=c[0].number_input(
+                "Annual loss from incidents £ (default: 24-month history ÷ 2)", 0, 200_000_000,
+                int(base_loss), 500_000),
+        )
+        st.caption("Contractors are costed as an annual run-rate. Segmentation and the inventory tool are one-off. "
+                   "Extra OT windows are costed as lost production at sites whose next shutdown is outside the "
+                   "plan horizon. Annual loss avoided = reduction in residual risk × annual incident loss.")
+    if selected:
+        t = _compare(tuple(selected), weeks, tuple(sites), a, (w.epss, w.kev, w.cvss, w.act_now_threshold))
+        best = t.iloc[1:].sort_values("risk_reduction_per_100k_gbp", ascending=False).iloc[0]
+        c = st.columns(3)
+        c[0].metric("Best value option", best.option.split(" (")[0][:28])
+        c[1].metric("Its risk reduction vs baseline", f"{best.risk_reduction_vs_baseline:.1%}")
+        c[2].metric("Its payback", f"{best.payback_years:.1f} years" if pd.notna(best.payback_years) else "n/a")
+        show = pd.DataFrame({
+            "Option": t.option,
+            "Cost £": t.cost_gbp.map("{:,.0f}".format),
+            "Residual risk after plan": t.residual.round(0),
+            "Risk reduction vs baseline": t.risk_reduction_vs_baseline.map("{:.1%}".format),
+            "Change in known-exploited risk on critical assets": t.kev_critical_change.map("{:+.0%}".format),
+            "Risk reduction per £100k": t.risk_reduction_per_100k_gbp.map(
+                lambda x: "" if pd.isna(x) else f"{x:.2%}"),
+            "Annual loss avoided £": t.annual_loss_avoided_gbp.map("{:,.0f}".format),
+            "Payback (years)": t.payback_years.map(lambda x: "" if pd.isna(x) else f"{x:.1f}"),
+            "Data confidence": t.data_confidence.round(2),
+            "Notes": t.notes,
+        })
+        st.dataframe(show, hide_index=True, width="stretch")
+        chart = t.iloc[1:][["option", "cost_gbp", "risk_reduction_vs_baseline"]].rename(
+            columns={"cost_gbp": "cost £", "risk_reduction_vs_baseline": "risk reduction vs baseline"})
+        st.markdown("**Cost against risk reduction.** Up and to the left is better value.")
+        st.scatter_chart(chart, x="cost £", y="risk reduction vs baseline", color="option")
+        st.markdown(
+            "**How to read this.** Better inventory data can *raise* the known-exploited risk on critical assets, "
+            "because it reveals critical assets that were hidden by missing ratings. That is the point of buying "
+            "it: decisions get based on the real picture, and data confidence goes up. Extra OT windows "
+            "buy little at high cost when shutdowns are already close, which is the COO's proportionality test. "
+            "Segmentation lowers exposure on the segmented sites, so the plan moves capacity to other work. That "
+            "can leave some known-exploited findings open elsewhere, which is why options are compared on total "
+            "residual risk.")
+    else:
+        st.info("Pick at least one option.")
 
 # --------------------------------------------------------------------------- #
 with tab_dq:

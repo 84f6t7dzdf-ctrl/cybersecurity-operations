@@ -15,7 +15,7 @@ COO and CFO can act on.
 ```bash
 pip install -r requirements.txt
 streamlit run app.py          # opens http://localhost:8501
-pytest -q                     # 6 tests
+pytest -q                     # 7 tests
 python -m asterion.generate   # regenerate data/ (optional; --seed N for a different estate)
 ```
 
@@ -27,6 +27,7 @@ python -m asterion.generate   # regenerate data/ (optional; --seed N for a diffe
 | **Action plan** | ~4,000 findings → grouped fix actions → a 4-week plan within the 48 specialists' capacity | Security ops |
 | **Facility view** | "Stuttgart: these PLCs have known-exploited weaknesses. Patching costs ~£740k now, or ~£0 at the 13 Dec shutdown. Protect now, patch then." | COO, plant managers |
 | **Board measures** | Critical assets with known-exploited weaknesses, risk removed per hour and per £, the diminishing-returns curve | Board, CFO |
+| **Investment what-if** | Pick options (OT segmentation at chosen sites, 2 contractors, an inventory clean-up tool, extra OT windows). For each one, and combined: cost, risk reduction against the baseline plan, change in known-exploited risk on critical assets, risk reduction per £100k and payback. **All assumptions are illustrative and editable.** | CFO, board |
 | **Data quality** | Owner and criticality coverage, ID match rate, stale records and OT firmware gaps, by business unit | CISO |
 | **Method** | How the score works and its assumptions ([docs/METHOD.md](docs/METHOD.md)) | Anyone challenging it |
 
@@ -37,19 +38,23 @@ python -m asterion.generate   # regenerate data/ (optional; --seed N for a diffe
    facility, a downtime cost and a recommended response.
 2. **Back-test.** The vulnerabilities used in past incidents sit at a median rank of about 1,100 under CVSS and
    about 60 under business risk. *The CVSS queue was keeping the team busy on the wrong things.*
-3. **Action plan.** Thousands of findings collapse into grouped fixes. The 4-week plan removes about 40% of
+3. **Action plan.** Thousands of findings collapse into grouped fixes. The 4-week plan removes about 41% of
    measured risk with the current team and no new hires.
 4. **Facility view (Stuttgart).** For OT, the answer is "protect now, patch at the 13 Dec shutdown", not
    "patch now and lose £740k of production". This addresses the COO's proportionality concern.
 5. **Board measures.** The diminishing-returns curve gives the CFO a way to judge future spend by the risk it removes.
-6. **Data quality.** The scorecard shows where inventory gaps make the ranking less certain, so the next
+6. **Investment what-if.** On this synthetic data, the inventory clean-up tool and 2 contractors give the most risk
+   reduction per £. Extra OT shutdowns cost a lot for little gain. This is how the CFO can test any future
+   request: show the risk it removes and how long it takes to pay back.
+7. **Data quality.** The scorecard shows where inventory gaps make the ranking less certain, so the next
    investment can go into fixing the data.
-7. Move the **sidebar weights** live to show the ranking is transparent and can be challenged.
+8. Move the **sidebar weights** live to show the ranking is transparent and can be challenged.
 
 ## Structure
 
 ```
 asterion/generate.py   synthetic Asterion-shaped data with the CISO's data quality problems built in
+asterion/scenarios.py  investment what-if: apply an option to the data, re-run, compare with baseline
 asterion/pipeline.py   match → infer criticality → score → actions → capacity plan → measures
 app.py                 Streamlit UI
 data/                  generated CSVs (facilities, segments, controls, IT/OT assets, applications,
